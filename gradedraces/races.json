@@ -5496,6 +5496,24 @@
     "venue": "京都",
     "grade": "GIII",
     "name": "京都2歳S",
+    "winner": "ゴールデンプロミス"
+  },
+  {
+    "date": "2026-11-29",
+    "time": "16:10",
+    "sport": "boat",
+    "venue": "常滑",
+    "grade": "SG",
+    "name": "チャレンジカップ",
+    "winner": ""
+  },
+  {
+    "date": "2026-11-29",
+    "time": "16:10",
+    "sport": "boat",
+    "venue": "常滑",
+    "grade": "GⅡ",
+    "name": "レディースチャレンジカップ",
     "winner": ""
   },
   {
@@ -5550,24 +5568,6 @@
     "venue": "東京",
     "grade": "GI",
     "name": "ジャパンC",
-    "winner": ""
-  },
-  {
-    "date": "2026-11-29",
-    "time": "",
-    "sport": "boat",
-    "venue": "常滑",
-    "grade": "SG",
-    "name": "チャレンジカップ",
-    "winner": ""
-  },
-  {
-    "date": "2026-11-29",
-    "time": "",
-    "sport": "boat",
-    "venue": "常滑",
-    "grade": "GⅡ",
-    "name": "レディースチャレンジカップ",
     "winner": ""
   },
   {
@@ -5716,10 +5716,10 @@
   },
   {
     "date": "2026-12-13",
-    "time": "",
+    "time": "10:00",
     "sport": "jra",
     "venue": "中山",
-    "grade": "GⅢ",
+    "grade": "GIII",
     "name": "カペラS",
     "winner": ""
   },
@@ -5728,7 +5728,7 @@
     "time": "",
     "sport": "jra",
     "venue": "阪神",
-    "grade": "GⅠ",
+    "grade": "GI",
     "name": "阪神ジュベナイルF",
     "winner": ""
   },

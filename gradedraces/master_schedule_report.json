@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T08:48:15.504691+09:00",
-  "base_date": "2026-11-28",
+  "generated_at": "2026-11-29T07:17:10.034226+09:00",
+  "base_date": "2026-11-29",
   "calendar_years": [
     2026,
     2027
@@ -13,7 +13,7 @@
   "new_addition_end": "2026-12-31",
   "added_count": 0,
   "deferred_addition_count": 141,
-  "updated_count": 10,
+  "updated_count": 11,
   "registered_only_count": 0,
   "duplicate_count": 0,
   "additions": [],
@@ -1686,7 +1686,7 @@
         "venue": "京都",
         "grade": "GⅢ",
         "name": "京都2歳S",
-        "winner": ""
+        "winner": "ゴールデンプロミス"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-11-28:京都2歳s"
@@ -1810,6 +1810,30 @@
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-06:チャンピオンズc"
+    },
+    {
+      "type": "master_updated",
+      "match_type": "exact",
+      "before": {
+        "date": "2026-12-12",
+        "time": "16:25",
+        "sport": "jra",
+        "venue": "中京",
+        "grade": "GIII",
+        "name": "中日新聞杯",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-12",
+        "time": "16:25",
+        "sport": "jra",
+        "venue": "中京",
+        "grade": "GⅢ",
+        "name": "中日新聞杯",
+        "winner": ""
+      },
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "source_id": "jra:2026:2026-12-12:中日新聞杯"
     }
   ],
   "registered_only": [],

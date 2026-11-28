@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T08:51:28.353397+09:00",
-  "center_date": "2026-11-28",
+  "generated_at": "2026-11-29T07:20:21.774863+09:00",
+  "center_date": "2026-11-29",
   "past_unresolved_count": 17,
-  "upcoming_missing_time_count": 16,
+  "upcoming_missing_time_count": 18,
   "past_unresolved": [
     {
       "date": "2026-09-05",
@@ -193,26 +193,6 @@
       ]
     },
     {
-      "date": "2026-11-29",
-      "sport": "boat",
-      "venue": "常滑",
-      "grade": "SG",
-      "name": "チャレンジカップ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "sport": "boat",
-      "venue": "常滑",
-      "grade": "GⅡ",
-      "name": "レディースチャレンジカップ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
       "date": "2026-12-02",
       "sport": "nar",
       "venue": "大井",
@@ -338,6 +318,46 @@
       "venue": "蒲郡",
       "grade": "GⅠ",
       "name": "オールジャパン竹島特別",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "jra",
+      "venue": "阪神",
+      "grade": "GI",
+      "name": "阪神ジュベナイルF",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "nar",
+      "venue": "佐賀",
+      "grade": "",
+      "name": "九州産グランプリ",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "nar",
+      "venue": "金沢",
+      "grade": "",
+      "name": "中日杯",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "sport": "keirin",
+      "venue": "佐世保",
+      "grade": "GP",
+      "name": "",
       "missing": [
         "time"
       ]

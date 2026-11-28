@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-11-28T08:51:28.352984+09:00",
+  "generated_at": "2026-11-29T07:20:21.774547+09:00",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 17,
-    "upcoming": 25
+    "recent_verification": 1,
+    "upcoming": 29
   },
   "sources": [
     {
       "name": "JRA",
       "ok": true,
-      "patch_count": 19,
+      "patch_count": 22,
       "fetched_urls": [
         "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0905.html",
@@ -25,7 +26,9 @@
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1205.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1205.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1206.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1212.html"
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1212.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html"
       ],
       "warnings": [],
       "error": ""
@@ -40,13 +43,13 @@
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=10&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F10%2F25&k_babaCode=22",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=22&k_nenndo=2026",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=11",
+        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=11&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=32&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=22",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=03",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=03&k_nenndo=2026",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=11",
-        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=11&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F02&k_babaCode=20",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=20&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F03&k_babaCode=20",
@@ -57,7 +60,9 @@
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=27",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=27&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=19",
-        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=19&k_nenndo=2026"
+        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=19&k_nenndo=2026",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F13&k_babaCode=32",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F13&k_babaCode=22"
       ],
       "warnings": [
         "地方競馬重賞一覧の本文を十分に確認できませんでした。個別レース情報の取得は継続します。"
@@ -67,12 +72,12 @@
     {
       "name": "ボートレース",
       "ok": true,
-      "patch_count": 0,
+      "patch_count": 2,
       "fetched_urls": [
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=01",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=02",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=03",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=08&hd=20261129",
+        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=08&hd=20261129&rno=12",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261202",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=11&hd=20261206",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=18&hd=20261208",
@@ -99,7 +104,8 @@
         "2026-11-15 立川: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=28&kaisaiBi=20261115&raceNo=12)",
         "2026-11-23 小倉: 公開結果取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceKekka.do?joCode=81&kaisaiBi=20261123&raceNo=12)",
         "2026-11-23 小倉: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=81&kaisaiBi=20261123&raceNo=12)",
-        "2026-12-06 別府: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=86&kaisaiBi=20261206&raceNo=12)"
+        "2026-12-06 別府: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=86&kaisaiBi=20261206&raceNo=12)",
+        "2026-12-13 佐世保: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=85&kaisaiBi=20261213&raceNo=12)"
       ],
       "error": ""
     },
