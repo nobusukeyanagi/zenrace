@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T07:20:21.774525+09:00",
-  "center_date": "2026-11-29",
+  "generated_at": "2026-11-30T07:22:44.889618+09:00",
+  "center_date": "2026-11-30",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 17,
-    "recent_verification": 1,
-    "upcoming": 29
+    "unresolved": 24,
+    "recent_verification": 8,
+    "upcoming": 21
   },
-  "target_count": 47,
-  "change_count": 16,
+  "target_count": 46,
+  "change_count": 19,
   "changes": [
     {
       "date": "2026-09-05",
@@ -119,33 +119,6 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-11-28",
-      "sport": "jra",
-      "venue": "京都",
-      "name": "京都2歳S",
-      "before": {
-        "date": "2026-11-28",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GⅢ",
-        "name": "京都2歳S",
-        "winner": "ゴールデンプロミス"
-      },
-      "after": {
-        "date": "2026-11-28",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GIII",
-        "name": "京都2歳S",
-        "winner": "ゴールデンプロミス"
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
-    {
       "date": "2026-11-29",
       "sport": "jra",
       "venue": "東京",
@@ -157,7 +130,7 @@
         "venue": "東京",
         "grade": "GⅠ",
         "name": "ジャパンC",
-        "winner": ""
+        "winner": "オンブズマン"
       },
       "after": {
         "date": "2026-11-29",
@@ -166,7 +139,7 @@
         "venue": "東京",
         "grade": "GI",
         "name": "ジャパンC",
-        "winner": ""
+        "winner": "オンブズマン"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -184,7 +157,7 @@
         "venue": "京都",
         "grade": "GⅢ",
         "name": "京阪杯",
-        "winner": ""
+        "winner": "レイピア"
       },
       "after": {
         "date": "2026-11-29",
@@ -193,7 +166,7 @@
         "venue": "京都",
         "grade": "GIII",
         "name": "京阪杯",
-        "winner": ""
+        "winner": "レイピア"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -314,7 +287,7 @@
       "name": "カペラS",
       "before": {
         "date": "2026-12-13",
-        "time": "",
+        "time": "10:00",
         "sport": "jra",
         "venue": "中山",
         "grade": "GⅢ",
@@ -323,7 +296,7 @@
       },
       "after": {
         "date": "2026-12-13",
-        "time": "",
+        "time": "10:00",
         "sport": "jra",
         "venue": "中山",
         "grade": "GIII",
@@ -362,31 +335,139 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-13",
-      "sport": "jra",
-      "venue": "中山",
-      "name": "カペラS",
+      "date": "2026-11-29",
+      "sport": "nar",
+      "venue": "水沢",
+      "name": "寒菊賞",
       "before": {
-        "date": "2026-12-13",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "カペラS",
+        "date": "2026-11-29",
+        "time": "16:55",
+        "sport": "nar",
+        "venue": "水沢",
+        "grade": "M3",
+        "name": "寒菊賞",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-13",
-        "time": "10:00",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "カペラS",
+        "date": "2026-11-29",
+        "time": "16:55",
+        "sport": "nar",
+        "venue": "水沢",
+        "grade": "M3",
+        "name": "寒菊賞",
+        "winner": "リケアサンバ"
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=11",
+      "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "nar",
+      "venue": "佐賀",
+      "name": "鳥栖大賞",
+      "before": {
+        "date": "2026-11-29",
+        "time": "17:05",
+        "sport": "nar",
+        "venue": "佐賀",
+        "grade": "",
+        "name": "鳥栖大賞",
         "winner": ""
       },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
-      "note": "JRA競馬番組"
+      "after": {
+        "date": "2026-11-29",
+        "time": "17:05",
+        "sport": "nar",
+        "venue": "佐賀",
+        "grade": "",
+        "name": "鳥栖大賞",
+        "winner": "シンメデージー"
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=32",
+      "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "nar",
+      "venue": "金沢",
+      "name": "徽軫賞",
+      "before": {
+        "date": "2026-11-29",
+        "time": "17:15",
+        "sport": "nar",
+        "venue": "金沢",
+        "grade": "",
+        "name": "徽軫賞",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-11-29",
+        "time": "17:15",
+        "sport": "nar",
+        "venue": "金沢",
+        "grade": "",
+        "name": "徽軫賞",
+        "winner": "エレインアスティ"
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=22",
+      "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-11-29",
+      "sport": "nar",
+      "venue": "帯広",
+      "name": "ばんえいオークス",
+      "before": {
+        "date": "2026-11-29",
+        "time": "19:35",
+        "sport": "nar",
+        "venue": "帯広",
+        "grade": "BG1",
+        "name": "ばんえいオークス",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-11-29",
+        "time": "19:35",
+        "sport": "nar",
+        "venue": "帯広",
+        "grade": "BG1",
+        "name": "ばんえいオークス",
+        "winner": "プリンセスミミ"
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F11%2F29&k_babaCode=03",
+      "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-12-02",
+      "sport": "nar",
+      "venue": "大井",
+      "name": "勝島王冠",
+      "before": {
+        "date": "2026-12-02",
+        "time": "",
+        "sport": "nar",
+        "venue": "大井",
+        "grade": "SⅡ",
+        "name": "勝島王冠",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-02",
+        "time": "20:10",
+        "sport": "nar",
+        "venue": "大井",
+        "grade": "SⅡ",
+        "name": "勝島王冠",
+        "winner": ""
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F02&k_babaCode=20",
+      "note": "地方競馬公式レース情報"
     },
     {
       "date": "2026-11-29",
@@ -395,7 +476,7 @@
       "name": "チャレンジカップ",
       "before": {
         "date": "2026-11-29",
-        "time": "",
+        "time": "16:10",
         "sport": "boat",
         "venue": "常滑",
         "grade": "SG",
@@ -409,7 +490,7 @@
         "venue": "常滑",
         "grade": "SG",
         "name": "チャレンジカップ",
-        "winner": ""
+        "winner": "宮之原 輝紀"
       },
       "source": "ボートレース",
       "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=08&hd=20261129&rno=12",
@@ -422,7 +503,7 @@
       "name": "レディースチャレンジカップ",
       "before": {
         "date": "2026-11-29",
-        "time": "",
+        "time": "16:10",
         "sport": "boat",
         "venue": "常滑",
         "grade": "GⅡ",
@@ -436,7 +517,7 @@
         "venue": "常滑",
         "grade": "GⅡ",
         "name": "レディースチャレンジカップ",
-        "winner": ""
+        "winner": "宮之原 輝紀"
       },
       "source": "ボートレース",
       "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=08&hd=20261129&rno=12",
