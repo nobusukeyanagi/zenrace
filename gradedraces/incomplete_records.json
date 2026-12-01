@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T07:22:44.889965+09:00",
-  "center_date": "2026-11-30",
+  "generated_at": "2026-12-01T15:18:33.428777+09:00",
+  "center_date": "2026-12-01",
   "past_unresolved_count": 18,
-  "upcoming_missing_time_count": 16,
+  "upcoming_missing_time_count": 14,
   "past_unresolved": [
     {
       "date": "2026-09-05",
@@ -198,26 +198,6 @@
       "venue": "尼崎",
       "grade": "GⅢ",
       "name": "",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "sport": "nar",
-      "venue": "大井",
-      "grade": "SⅢ",
-      "name": "ジェムストーン賞",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "sport": "nar",
-      "venue": "笠松",
-      "grade": "SPⅢ",
-      "name": "レジェンドハンター記念",
       "missing": [
         "time"
       ]

@@ -5521,7 +5521,7 @@
     "time": "16:15",
     "sport": "jra",
     "venue": "京都",
-    "grade": "GIII",
+    "grade": "GⅢ",
     "name": "京阪杯",
     "winner": "レイピア"
   },
@@ -5590,7 +5590,7 @@
   },
   {
     "date": "2026-12-03",
-    "time": "",
+    "time": "20:10",
     "sport": "nar",
     "venue": "大井",
     "grade": "SⅢ",
@@ -5599,7 +5599,7 @@
   },
   {
     "date": "2026-12-04",
-    "time": "",
+    "time": "15:45",
     "sport": "nar",
     "venue": "笠松",
     "grade": "SPⅢ",
@@ -6066,6 +6066,24 @@
     "winner": ""
   },
   {
+    "date": "2027-01-04",
+    "time": "",
+    "sport": "jra",
+    "venue": "中山",
+    "grade": "GⅢ",
+    "name": "中山金杯",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-04",
+    "time": "",
+    "sport": "jra",
+    "venue": "京都",
+    "grade": "GⅢ",
+    "name": "京都金杯",
+    "winner": ""
+  },
+  {
     "date": "2027-01-07",
     "time": "",
     "sport": "keirin",
@@ -6081,6 +6099,24 @@
     "venue": "児島",
     "grade": "GⅢ",
     "name": "オールレディース",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-10",
+    "time": "",
+    "sport": "jra",
+    "venue": "中山",
+    "grade": "GⅢ",
+    "name": "フェアリーS",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-11",
+    "time": "",
+    "sport": "jra",
+    "venue": "京都",
+    "grade": "GⅢ",
+    "name": "シンザン記念",
     "winner": ""
   },
   {
@@ -6113,6 +6149,24 @@
   {
     "date": "2027-01-17",
     "time": "",
+    "sport": "jra",
+    "venue": "中山",
+    "grade": "GⅢ",
+    "name": "京成杯",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-17",
+    "time": "",
+    "sport": "jra",
+    "venue": "京都",
+    "grade": "GⅡ",
+    "name": "日経新春杯",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-17",
+    "time": "",
     "sport": "keirin",
     "venue": "大宮",
     "grade": "GⅢ",
@@ -6131,10 +6185,37 @@
   {
     "date": "2027-01-23",
     "time": "",
+    "sport": "jra",
+    "venue": "小倉",
+    "grade": "GⅢ",
+    "name": "小倉牝馬S",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-23",
+    "time": "",
     "sport": "boat",
     "venue": "常滑",
     "grade": "GⅢ",
     "name": "オールレディース",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-24",
+    "time": "",
+    "sport": "jra",
+    "venue": "中山",
+    "grade": "GⅡ",
+    "name": "アメリカJCC",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-24",
+    "time": "",
+    "sport": "jra",
+    "venue": "京都",
+    "grade": "GⅡ",
+    "name": "プロキオンS",
     "winner": ""
   },
   {
@@ -6171,6 +6252,24 @@
     "venue": "平和島",
     "grade": "GⅡ",
     "name": "モーターボート大賞",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-31",
+    "time": "",
+    "sport": "jra",
+    "venue": "京都",
+    "grade": "GⅢ",
+    "name": "シルクロードS",
+    "winner": ""
+  },
+  {
+    "date": "2027-01-31",
+    "time": "",
+    "sport": "jra",
+    "venue": "東京",
+    "grade": "GⅢ",
+    "name": "根岸S",
     "winner": ""
   },
   {

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T07:19:41.466003+09:00",
-  "base_date": "2026-11-30",
+  "generated_at": "2026-12-01T15:15:51.711842+09:00",
+  "base_date": "2026-12-01",
   "calendar_years": [
     2026,
     2027
@@ -10,14 +10,13 @@
     2027
   ],
   "official_record_count": 326,
-  "new_addition_end": "2026-12-31",
-  "added_count": 0,
-  "deferred_addition_count": 141,
-  "updated_count": 13,
+  "new_addition_end": "2027-01-31",
+  "added_count": 11,
+  "deferred_addition_count": 130,
+  "updated_count": 12,
   "registered_only_count": 0,
   "duplicate_count": 0,
-  "additions": [],
-  "deferred_additions": [
+  "additions": [
     {
       "date": "2027-01-04",
       "time": "",
@@ -138,7 +137,9 @@
       "winner": "",
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
       "source_id": "jra:2027:2027-01-31:根岸s"
-    },
+    }
+  ],
+  "deferred_additions": [
     {
       "date": "2027-02-07",
       "time": "",
@@ -1671,37 +1672,13 @@
       "type": "master_updated",
       "match_type": "exact",
       "before": {
-        "date": "2026-11-28",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GIII",
-        "name": "京都2歳S",
-        "winner": "ゴールデンプロミス"
-      },
-      "after": {
-        "date": "2026-11-28",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GⅢ",
-        "name": "京都2歳S",
-        "winner": "ゴールデンプロミス"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-11-28:京都2歳s"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
         "date": "2026-11-29",
         "time": "16:15",
         "sport": "jra",
         "venue": "京都",
         "grade": "GIII",
         "name": "京阪杯",
-        "winner": ""
+        "winner": "レイピア"
       },
       "after": {
         "date": "2026-11-29",
@@ -1725,7 +1702,7 @@
         "venue": "東京",
         "grade": "GI",
         "name": "ジャパンC",
-        "winner": ""
+        "winner": "オンブズマン"
       },
       "after": {
         "date": "2026-11-29",
