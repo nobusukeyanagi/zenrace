@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T15:18:33.428146+09:00",
-  "center_date": "2026-12-01",
+  "generated_at": "2026-12-02T22:22:39.702752+09:00",
+  "center_date": "2026-12-02",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 18,
-    "upcoming": 21
+    "upcoming": 22
   },
-  "target_count": 39,
+  "target_count": 40,
   "change_count": 13,
   "changes": [
     {
@@ -307,58 +307,58 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "sport": "nar",
       "venue": "大井",
-      "name": "ジェムストーン賞",
+      "name": "勝島王冠",
       "before": {
-        "date": "2026-12-03",
-        "time": "",
-        "sport": "nar",
-        "venue": "大井",
-        "grade": "SⅢ",
-        "name": "ジェムストーン賞",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "time": "20:10",
         "sport": "nar",
         "venue": "大井",
-        "grade": "SⅢ",
-        "name": "ジェムストーン賞",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F03&k_babaCode=20",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-04",
-      "sport": "nar",
-      "venue": "笠松",
-      "name": "レジェンドハンター記念",
-      "before": {
-        "date": "2026-12-04",
-        "time": "",
-        "sport": "nar",
-        "venue": "笠松",
-        "grade": "SPⅢ",
-        "name": "レジェンドハンター記念",
+        "grade": "SⅡ",
+        "name": "勝島王冠",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-04",
-        "time": "15:45",
+        "date": "2026-12-02",
+        "time": "20:10",
         "sport": "nar",
-        "venue": "笠松",
-        "grade": "SPⅢ",
-        "name": "レジェンドハンター記念",
-        "winner": ""
+        "venue": "大井",
+        "grade": "SⅡ",
+        "name": "勝島王冠",
+        "winner": "サントノーレ"
       },
       "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F04&k_babaCode=23",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F02&k_babaCode=20",
       "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-12-02",
+      "sport": "boat",
+      "venue": "尼崎",
+      "name": "",
+      "before": {
+        "date": "2026-12-02",
+        "time": "",
+        "sport": "boat",
+        "venue": "尼崎",
+        "grade": "GⅢ",
+        "name": "",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-02",
+        "time": "16:08",
+        "sport": "boat",
+        "venue": "尼崎",
+        "grade": "GⅢ",
+        "name": "",
+        "winner": "吉川 元浩"
+      },
+      "source": "ボートレース",
+      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=13&hd=20261202&rno=12",
+      "note": "BOAT RACE公式12R結果"
     }
   ]
 }

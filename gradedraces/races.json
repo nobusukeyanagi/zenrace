@@ -5572,21 +5572,21 @@
   },
   {
     "date": "2026-12-02",
+    "time": "16:08",
+    "sport": "boat",
+    "venue": "尼崎",
+    "grade": "GⅢ",
+    "name": "",
+    "winner": "吉川 元浩"
+  },
+  {
+    "date": "2026-12-02",
     "time": "20:10",
     "sport": "nar",
     "venue": "大井",
     "grade": "SⅡ",
     "name": "勝島王冠",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-02",
-    "time": "",
-    "sport": "boat",
-    "venue": "尼崎",
-    "grade": "GⅢ",
-    "name": "",
-    "winner": ""
+    "winner": "サントノーレ"
   },
   {
     "date": "2026-12-03",
