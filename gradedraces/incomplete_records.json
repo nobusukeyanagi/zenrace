@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T22:22:39.703171+09:00",
-  "center_date": "2026-12-02",
+  "generated_at": "2026-12-04T02:38:01.637391+09:00",
+  "center_date": "2026-12-04",
   "past_unresolved_count": 18,
   "upcoming_missing_time_count": 14,
   "past_unresolved": [
@@ -204,16 +204,6 @@
     },
     {
       "date": "2026-12-06",
-      "sport": "nar",
-      "venue": "佐賀",
-      "grade": "",
-      "name": "フォーマルハウト賞",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-06",
       "sport": "boat",
       "venue": "びわこ",
       "grade": "GⅢ",
@@ -328,6 +318,16 @@
       "venue": "川崎",
       "grade": "JpnⅠ",
       "name": "全日本2歳優駿",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "sport": "boat",
+      "venue": "福岡",
+      "grade": "GⅢ",
+      "name": "",
       "missing": [
         "time"
       ]

@@ -5595,7 +5595,7 @@
     "venue": "大井",
     "grade": "SⅢ",
     "name": "ジェムストーン賞",
-    "winner": ""
+    "winner": "アクチュエル"
   },
   {
     "date": "2026-12-04",
@@ -5626,20 +5626,20 @@
   },
   {
     "date": "2026-12-06",
-    "time": "",
-    "sport": "jra",
-    "venue": "中京",
-    "grade": "GI",
-    "name": "チャンピオンズC",
+    "time": "18:05",
+    "sport": "nar",
+    "venue": "佐賀",
+    "grade": "",
+    "name": "フォーマルハウト賞",
     "winner": ""
   },
   {
     "date": "2026-12-06",
     "time": "",
-    "sport": "nar",
-    "venue": "佐賀",
-    "grade": "",
-    "name": "フォーマルハウト賞",
+    "sport": "jra",
+    "venue": "中京",
+    "grade": "GI",
+    "name": "チャンピオンズC",
     "winner": ""
   },
   {

@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-02T22:22:39.702752+09:00",
-  "center_date": "2026-12-02",
+  "generated_at": "2026-12-04T02:38:01.636980+09:00",
+  "center_date": "2026-12-04",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 18,
-    "upcoming": 22
+    "unresolved": 19,
+    "recent_verification": 1,
+    "upcoming": 20
   },
-  "target_count": 40,
+  "target_count": 39,
   "change_count": 13,
   "changes": [
     {
@@ -307,58 +308,58 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "sport": "nar",
       "venue": "大井",
-      "name": "勝島王冠",
+      "name": "ジェムストーン賞",
       "before": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "time": "20:10",
         "sport": "nar",
         "venue": "大井",
-        "grade": "SⅡ",
-        "name": "勝島王冠",
+        "grade": "SⅢ",
+        "name": "ジェムストーン賞",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "time": "20:10",
         "sport": "nar",
         "venue": "大井",
-        "grade": "SⅡ",
-        "name": "勝島王冠",
-        "winner": "サントノーレ"
+        "grade": "SⅢ",
+        "name": "ジェムストーン賞",
+        "winner": "アクチュエル"
       },
       "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F02&k_babaCode=20",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F03&k_babaCode=20",
       "note": "地方競馬公式レース情報"
     },
     {
-      "date": "2026-12-02",
-      "sport": "boat",
-      "venue": "尼崎",
-      "name": "",
+      "date": "2026-12-06",
+      "sport": "nar",
+      "venue": "佐賀",
+      "name": "フォーマルハウト賞",
       "before": {
-        "date": "2026-12-02",
+        "date": "2026-12-06",
         "time": "",
-        "sport": "boat",
-        "venue": "尼崎",
-        "grade": "GⅢ",
-        "name": "",
+        "sport": "nar",
+        "venue": "佐賀",
+        "grade": "",
+        "name": "フォーマルハウト賞",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-02",
-        "time": "16:08",
-        "sport": "boat",
-        "venue": "尼崎",
-        "grade": "GⅢ",
-        "name": "",
-        "winner": "吉川 元浩"
+        "date": "2026-12-06",
+        "time": "18:05",
+        "sport": "nar",
+        "venue": "佐賀",
+        "grade": "",
+        "name": "フォーマルハウト賞",
+        "winner": ""
       },
-      "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=13&hd=20261202&rno=12",
-      "note": "BOAT RACE公式12R結果"
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F06&k_babaCode=32",
+      "note": "地方競馬公式レース情報"
     }
   ]
 }
