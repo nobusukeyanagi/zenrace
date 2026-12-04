@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T02:38:01.637001+09:00",
+  "generated_at": "2026-12-05T07:53:36.589660+09:00",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 19,
+    "unresolved": 18,
     "recent_verification": 1,
     "upcoming": 20
   },
@@ -10,10 +10,9 @@
     {
       "name": "JRA",
       "ok": true,
-      "patch_count": 18,
+      "patch_count": 19,
       "fetched_urls": [
         "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/9/0905.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0912.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0919.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/10/1010.html",
@@ -26,7 +25,8 @@
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1206.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1212.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html"
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1219.html"
       ],
       "warnings": [],
       "error": ""
@@ -34,16 +34,14 @@
     {
       "name": "地方競馬",
       "ok": true,
-      "patch_count": 5,
+      "patch_count": 4,
       "fetched_urls": [
         "https://www.keiba.go.jp/gradedrace/schedule.html",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F10%2F25&k_babaCode=10",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=10&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F10%2F25&k_babaCode=22",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=22&k_nenndo=2026",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F03&k_babaCode=20",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F04&k_babaCode=23",
-        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=23&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F06&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=32&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F08&k_babaCode=11",

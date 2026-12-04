@@ -3919,7 +3919,7 @@
     "time": "",
     "sport": "jra",
     "venue": "中山",
-    "grade": "GIII",
+    "grade": "GⅢ",
     "name": "京成杯オータムH",
     "winner": "ピコローズ"
   },
@@ -5604,7 +5604,7 @@
     "venue": "笠松",
     "grade": "SPⅢ",
     "name": "レジェンドハンター記念",
-    "winner": ""
+    "winner": "タロ"
   },
   {
     "date": "2026-12-05",
@@ -5779,10 +5779,10 @@
   },
   {
     "date": "2026-12-19",
-    "time": "",
+    "time": "09:55",
     "sport": "jra",
     "venue": "中山",
-    "grade": "GⅢ",
+    "grade": "GIII",
     "name": "ターコイズS",
     "winner": ""
   },

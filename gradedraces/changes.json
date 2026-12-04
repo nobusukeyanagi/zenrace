@@ -1,42 +1,15 @@
 {
-  "generated_at": "2026-12-04T02:38:01.636980+09:00",
-  "center_date": "2026-12-04",
+  "generated_at": "2026-12-05T07:53:36.589637+09:00",
+  "center_date": "2026-12-05",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 19,
+    "unresolved": 18,
     "recent_verification": 1,
     "upcoming": 20
   },
-  "target_count": 39,
+  "target_count": 38,
   "change_count": 13,
   "changes": [
-    {
-      "date": "2026-09-05",
-      "sport": "jra",
-      "venue": "中山",
-      "name": "京成杯オータムH",
-      "before": {
-        "date": "2026-09-05",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GⅢ",
-        "name": "京成杯オータムH",
-        "winner": "ピコローズ"
-      },
-      "after": {
-        "date": "2026-09-05",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "京成杯オータムH",
-        "winner": "ピコローズ"
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
     {
       "date": "2026-09-12",
       "sport": "jra",
@@ -308,57 +281,84 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-03",
-      "sport": "nar",
-      "venue": "大井",
-      "name": "ジェムストーン賞",
+      "date": "2026-12-19",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "ターコイズS",
       "before": {
-        "date": "2026-12-03",
-        "time": "20:10",
-        "sport": "nar",
-        "venue": "大井",
-        "grade": "SⅢ",
-        "name": "ジェムストーン賞",
+        "date": "2026-12-19",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅢ",
+        "name": "ターコイズS",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-03",
-        "time": "20:10",
-        "sport": "nar",
-        "venue": "大井",
-        "grade": "SⅢ",
-        "name": "ジェムストーン賞",
-        "winner": "アクチュエル"
+        "date": "2026-12-19",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "ターコイズS",
+        "winner": ""
       },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F03&k_babaCode=20",
-      "note": "地方競馬公式レース情報"
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-06",
-      "sport": "nar",
-      "venue": "佐賀",
-      "name": "フォーマルハウト賞",
+      "date": "2026-12-19",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "ターコイズS",
       "before": {
-        "date": "2026-12-06",
+        "date": "2026-12-19",
         "time": "",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "フォーマルハウト賞",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "ターコイズS",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-06",
-        "time": "18:05",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "フォーマルハウト賞",
+        "date": "2026-12-19",
+        "time": "09:55",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "ターコイズS",
         "winner": ""
       },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1219.html",
+      "note": "JRA競馬番組"
+    },
+    {
+      "date": "2026-12-04",
+      "sport": "nar",
+      "venue": "笠松",
+      "name": "レジェンドハンター記念",
+      "before": {
+        "date": "2026-12-04",
+        "time": "15:45",
+        "sport": "nar",
+        "venue": "笠松",
+        "grade": "SPⅢ",
+        "name": "レジェンドハンター記念",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-04",
+        "time": "15:45",
+        "sport": "nar",
+        "venue": "笠松",
+        "grade": "SPⅢ",
+        "name": "レジェンドハンター記念",
+        "winner": "タロ"
+      },
       "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F06&k_babaCode=32",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F04&k_babaCode=23",
       "note": "地方競馬公式レース情報"
     }
   ]
