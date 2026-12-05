@@ -5613,7 +5613,7 @@
     "venue": "阪神",
     "grade": "GIII",
     "name": "鳴尾記念",
-    "winner": ""
+    "winner": "レディネス"
   },
   {
     "date": "2026-12-05",
@@ -5622,6 +5622,15 @@
     "venue": "中山",
     "grade": "GII",
     "name": "ステイヤーズS",
+    "winner": "ローシャムパーク"
+  },
+  {
+    "date": "2026-12-06",
+    "time": "16:05",
+    "sport": "boat",
+    "venue": "びわこ",
+    "grade": "GⅢ",
+    "name": "オールレディース",
     "winner": ""
   },
   {
@@ -5645,15 +5654,6 @@
   {
     "date": "2026-12-06",
     "time": "",
-    "sport": "boat",
-    "venue": "びわこ",
-    "grade": "GⅢ",
-    "name": "オールレディース",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-06",
-    "time": "",
     "sport": "keirin",
     "venue": "別府",
     "grade": "GP",
@@ -5662,7 +5662,7 @@
   },
   {
     "date": "2026-12-08",
-    "time": "",
+    "time": "17:00",
     "sport": "nar",
     "venue": "水沢",
     "grade": "M2",
@@ -5788,10 +5788,10 @@
   },
   {
     "date": "2026-12-20",
-    "time": "",
+    "time": "15:40",
     "sport": "jra",
     "venue": "阪神",
-    "grade": "GⅠ",
+    "grade": "GI",
     "name": "朝日杯フューチュリティS",
     "winner": ""
   },

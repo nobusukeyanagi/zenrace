@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-05T07:53:36.589999+09:00",
-  "center_date": "2026-12-05",
-  "past_unresolved_count": 17,
-  "upcoming_missing_time_count": 14,
+  "generated_at": "2026-12-06T07:34:06.462741+09:00",
+  "center_date": "2026-12-06",
+  "past_unresolved_count": 16,
+  "upcoming_missing_time_count": 15,
   "past_unresolved": [
-    {
-      "date": "2026-09-06",
-      "sport": "auto",
-      "venue": "山陽",
-      "grade": "GⅡ",
-      "name": "小林啓二杯",
-      "missing": [
-        "time"
-      ]
-    },
     {
       "date": "2026-09-12",
       "sport": "jra",
@@ -194,30 +184,10 @@
     },
     {
       "date": "2026-12-06",
-      "sport": "boat",
-      "venue": "びわこ",
-      "grade": "GⅢ",
-      "name": "オールレディース",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-06",
       "sport": "keirin",
       "venue": "別府",
       "grade": "GP",
       "name": "",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "sport": "nar",
-      "venue": "水沢",
-      "grade": "M2",
-      "name": "北上川大賞典",
       "missing": [
         "time"
       ]
@@ -318,6 +288,36 @@
       "venue": "福岡",
       "grade": "GⅢ",
       "name": "",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "nar",
+      "venue": "佐賀",
+      "grade": "",
+      "name": "佐賀2歳優駿",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "boat",
+      "venue": "大村",
+      "grade": "SG",
+      "name": "グランプリ",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "boat",
+      "venue": "大村",
+      "grade": "SG",
+      "name": "グランプリシリーズ",
       "missing": [
         "time"
       ]

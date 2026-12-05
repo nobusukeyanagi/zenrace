@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:53:36.733479+09:00",
-  "base_date": "2026-12-05",
+  "generated_at": "2026-12-06T07:34:06.592578+09:00",
+  "base_date": "2026-12-06",
   "steps": [
     {
       "command": [
@@ -51,10 +51,10 @@
     "master_updated": 11,
     "master_review_required": 0,
     "master_duplicates": 0,
-    "detail_targets": 38,
-    "detail_changes": 13,
-    "past_unresolved": 17,
-    "upcoming_missing_time": 14,
+    "detail_targets": 40,
+    "detail_changes": 15,
+    "past_unresolved": 16,
+    "upcoming_missing_time": 15,
     "detail_source_failures": 0
   }
 }

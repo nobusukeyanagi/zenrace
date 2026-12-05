@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:50:54.610470+09:00",
-  "base_date": "2026-12-05",
+  "generated_at": "2026-12-06T07:31:18.507536+09:00",
+  "base_date": "2026-12-06",
   "calendar_years": [
     2026,
     2027
@@ -1454,30 +1454,6 @@
       "type": "master_updated",
       "match_type": "exact",
       "before": {
-        "date": "2026-09-05",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "京成杯オータムH",
-        "winner": "ピコローズ"
-      },
-      "after": {
-        "date": "2026-09-05",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GⅢ",
-        "name": "京成杯オータムH",
-        "winner": "ピコローズ"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-09-05:京成杯オータムh"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
         "date": "2026-09-12",
         "time": "",
         "sport": "jra",
@@ -1589,7 +1565,7 @@
         "venue": "中山",
         "grade": "GⅡ",
         "name": "ステイヤーズS",
-        "winner": ""
+        "winner": "ローシャムパーク"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-05:ステイヤーズs"
@@ -1613,7 +1589,7 @@
         "venue": "阪神",
         "grade": "GⅢ",
         "name": "鳴尾記念",
-        "winner": ""
+        "winner": "レディネス"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-05:鳴尾記念"
@@ -1713,6 +1689,30 @@
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-13:阪神ジュベナイルf"
+    },
+    {
+      "type": "master_updated",
+      "match_type": "exact",
+      "before": {
+        "date": "2026-12-19",
+        "time": "09:55",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "ターコイズS",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-19",
+        "time": "09:55",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅢ",
+        "name": "ターコイズS",
+        "winner": ""
+      },
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "source_id": "jra:2026:2026-12-19:ターコイズs"
     }
   ],
   "registered_only": [],
