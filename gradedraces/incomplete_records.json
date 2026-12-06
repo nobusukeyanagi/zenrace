@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T07:34:06.462741+09:00",
-  "center_date": "2026-12-06",
-  "past_unresolved_count": 16,
-  "upcoming_missing_time_count": 15,
+  "generated_at": "2026-12-07T07:33:59.244613+09:00",
+  "center_date": "2026-12-07",
+  "past_unresolved_count": 19,
+  "upcoming_missing_time_count": 11,
   "past_unresolved": [
     {
       "date": "2026-09-12",
@@ -169,9 +169,17 @@
       "missing": [
         "time"
       ]
-    }
-  ],
-  "upcoming_missing_time": [
+    },
+    {
+      "date": "2026-12-06",
+      "sport": "nar",
+      "venue": "佐賀",
+      "grade": "",
+      "name": "フォーマルハウト賞",
+      "missing": [
+        "winner"
+      ]
+    },
     {
       "date": "2026-12-06",
       "sport": "jra",
@@ -189,35 +197,18 @@
       "grade": "GP",
       "name": "",
       "missing": [
-        "time"
+        "time",
+        "winner"
       ]
-    },
+    }
+  ],
+  "upcoming_missing_time": [
     {
       "date": "2026-12-08",
       "sport": "boat",
       "venue": "徳山",
       "grade": "GⅠ",
       "name": "徳山クラウン争奪戦",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "園田",
-      "grade": "重賞Ⅰ",
-      "name": "園田金盃",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "船橋",
-      "grade": "SⅢ",
-      "name": "船橋記念",
       "missing": [
         "time"
       ]

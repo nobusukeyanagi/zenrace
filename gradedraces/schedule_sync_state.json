@@ -2,8 +2,8 @@
   "pages": {
     "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html": {
       "source": "JRA公式重賞一覧",
-      "content_hash": "37f6e249e77d5c610d7f8d4292f2929ec17290484986f69f04d8c359e8a8d81e",
-      "last_changed_at": "2026-12-06T07:31:18.509280+09:00"
+      "content_hash": "0f96f684db47e9b246d47910a518df35263481c0d3dec809dbdbf2be99439981",
+      "last_changed_at": "2026-12-07T07:31:07.725584+09:00"
     },
     "https://www.keiba.go.jp/gradedrace/schedule.html": {
       "source": "地方競馬公式重賞一覧",
@@ -17,8 +17,8 @@
     },
     "https://keirin.jp/pc/graderaceschedule?scyy=2027": {
       "source": "KEIRIN.JP公式グレード日程",
-      "content_hash": "7aec85acfa1fbab1cf20e44d470de5461369316d83eaaf28927772835d9f33c7",
-      "last_changed_at": "2026-12-06T07:31:18.509280+09:00"
+      "content_hash": "55492795f12e7120981eafc3757faab5576d476e7d8201860bb016d413504fc9",
+      "last_changed_at": "2026-12-07T07:31:07.725584+09:00"
     },
     "https://www.keiba.go.jp/maintenance/20261021.html": {
       "source": "地方競馬公式重賞一覧",
