@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:31:07.723691+09:00",
-  "base_date": "2026-12-07",
+  "generated_at": "2026-12-08T13:42:17.805462+09:00",
+  "base_date": "2026-12-08",
   "calendar_years": [
     2026,
     2027
@@ -13,7 +13,7 @@
   "new_addition_end": "2027-01-31",
   "added_count": 0,
   "deferred_addition_count": 130,
-  "updated_count": 12,
+  "updated_count": 10,
   "registered_only_count": 0,
   "duplicate_count": 0,
   "additions": [],
@@ -1550,61 +1550,13 @@
       "type": "master_updated",
       "match_type": "exact",
       "before": {
-        "date": "2026-12-05",
-        "time": "16:20",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GII",
-        "name": "ステイヤーズS",
-        "winner": "ローシャムパーク"
-      },
-      "after": {
-        "date": "2026-12-05",
-        "time": "16:20",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GⅡ",
-        "name": "ステイヤーズS",
-        "winner": "ローシャムパーク"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-12-05:ステイヤーズs"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
-        "date": "2026-12-05",
-        "time": "15:15",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GIII",
-        "name": "鳴尾記念",
-        "winner": "レディネス"
-      },
-      "after": {
-        "date": "2026-12-05",
-        "time": "15:15",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GⅢ",
-        "name": "鳴尾記念",
-        "winner": "レディネス"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-12-05:鳴尾記念"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
         "date": "2026-12-06",
         "time": "",
         "sport": "jra",
         "venue": "中京",
         "grade": "GI",
         "name": "チャンピオンズC",
-        "winner": ""
+        "winner": "ミッキーファイト"
       },
       "after": {
         "date": "2026-12-06",

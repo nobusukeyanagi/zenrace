@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-07T07:33:59.244219+09:00",
+  "generated_at": "2026-12-08T13:44:53.321003+09:00",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 20,
-    "recent_verification": 4,
-    "upcoming": 18
+    "unresolved": 19,
+    "upcoming": 19
   },
   "sources": [
     {
@@ -67,8 +66,7 @@
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=01",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=02",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=03",
-        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=11&hd=20261206&rno=12",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=18&hd=20261208",
+        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=18&hd=20261208&rno=12",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=07&hd=20261211",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=22&hd=20261218",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261220"
@@ -96,7 +94,8 @@
         "2026-11-23 小倉: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=81&kaisaiBi=20261123&raceNo=12)",
         "2026-12-06 別府: 公開結果取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceKekka.do?joCode=86&kaisaiBi=20261206&raceNo=12)",
         "2026-12-06 別府: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=86&kaisaiBi=20261206&raceNo=12)",
-        "2026-12-13 佐世保: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=85&kaisaiBi=20261213&raceNo=12)"
+        "2026-12-13 佐世保: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=85&kaisaiBi=20261213&raceNo=12)",
+        "2026-12-22 川崎: 発走時刻取得を見送り (403 Client Error: Forbidden for url: https://www.oddspark.com/keirin/RaceList.do?joCode=34&kaisaiBi=20261222&raceNo=12)"
       ],
       "error": ""
     },

@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-07T07:33:59.244201+09:00",
-  "center_date": "2026-12-07",
+  "generated_at": "2026-12-08T13:44:53.320985+09:00",
+  "center_date": "2026-12-08",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 20,
-    "recent_verification": 4,
-    "upcoming": 18
+    "unresolved": 19,
+    "upcoming": 19
   },
   "target_count": 38,
-  "change_count": 13,
+  "change_count": 11,
   "changes": [
     {
       "date": "2026-09-12",
@@ -281,84 +280,30 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "園田",
-      "name": "園田金盃",
-      "before": {
-        "date": "2026-12-09",
-        "time": "",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "重賞Ⅰ",
-        "name": "園田金盃",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-09",
-        "time": "16:05",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "重賞Ⅰ",
-        "name": "園田金盃",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=27",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "船橋",
-      "name": "船橋記念",
-      "before": {
-        "date": "2026-12-09",
-        "time": "",
-        "sport": "nar",
-        "venue": "船橋",
-        "grade": "SⅢ",
-        "name": "船橋記念",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-09",
-        "time": "20:05",
-        "sport": "nar",
-        "venue": "船橋",
-        "grade": "SⅢ",
-        "name": "船橋記念",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=19",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "sport": "boat",
-      "venue": "びわこ",
-      "name": "オールレディース",
+      "venue": "徳山",
+      "name": "徳山クラウン争奪戦",
       "before": {
-        "date": "2026-12-06",
-        "time": "16:05",
+        "date": "2026-12-08",
+        "time": "",
         "sport": "boat",
-        "venue": "びわこ",
-        "grade": "GⅢ",
-        "name": "オールレディース",
+        "venue": "徳山",
+        "grade": "GⅠ",
+        "name": "徳山クラウン争奪戦",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-06",
-        "time": "16:05",
+        "date": "2026-12-08",
+        "time": "16:20",
         "sport": "boat",
-        "venue": "びわこ",
-        "grade": "GⅢ",
-        "name": "オールレディース",
-        "winner": "井上 遥妃"
+        "venue": "徳山",
+        "grade": "GⅠ",
+        "name": "徳山クラウン争奪戦",
+        "winner": ""
       },
       "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=11&hd=20261206&rno=12",
+      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=18&hd=20261208&rno=12",
       "note": "BOAT RACE公式12R結果"
     }
   ]

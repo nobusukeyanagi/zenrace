@@ -5662,20 +5662,20 @@
   },
   {
     "date": "2026-12-08",
+    "time": "16:20",
+    "sport": "boat",
+    "venue": "徳山",
+    "grade": "GⅠ",
+    "name": "徳山クラウン争奪戦",
+    "winner": ""
+  },
+  {
+    "date": "2026-12-08",
     "time": "17:00",
     "sport": "nar",
     "venue": "水沢",
     "grade": "M2",
     "name": "北上川大賞典",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-08",
-    "time": "",
-    "sport": "boat",
-    "venue": "徳山",
-    "grade": "GⅠ",
-    "name": "徳山クラウン争奪戦",
     "winner": ""
   },
   {
