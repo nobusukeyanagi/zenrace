@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T13:44:53.321398+09:00",
-  "center_date": "2026-12-08",
+  "generated_at": "2026-12-09T10:33:27.528426+09:00",
+  "center_date": "2026-12-09",
   "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 11,
+  "upcoming_missing_time_count": 13,
   "past_unresolved": [
     {
       "date": "2026-09-12",
@@ -309,6 +309,26 @@
       "venue": "川崎",
       "grade": "GP",
       "name": "",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "sport": "nar",
+      "venue": "名古屋",
+      "grade": "JpnⅢ",
+      "name": "名古屋大賞典",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "sport": "nar",
+      "venue": "浦和",
+      "grade": "SⅠ",
+      "name": "ゴールドカップ",
       "missing": [
         "time"
       ]

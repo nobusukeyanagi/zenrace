@@ -17,8 +17,8 @@
     },
     "https://keirin.jp/pc/graderaceschedule?scyy=2027": {
       "source": "KEIRIN.JP公式グレード日程",
-      "content_hash": "4570fd3ae36a37fb4886ccb468294f9937bd9c45e125d914ac17dfd910b3094c",
-      "last_changed_at": "2026-12-08T13:42:17.807270+09:00"
+      "content_hash": "ac94ad8288d24ace4611a6a5d132b44ead88c50e6555cc209424740e3a2725db",
+      "last_changed_at": "2026-12-09T10:30:46.517931+09:00"
     },
     "https://www.keiba.go.jp/maintenance/20261021.html": {
       "source": "地方競馬公式重賞一覧",
