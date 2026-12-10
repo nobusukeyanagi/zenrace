@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T10:33:27.528426+09:00",
-  "center_date": "2026-12-09",
+  "generated_at": "2026-12-10T15:03:04.707672+09:00",
+  "center_date": "2026-12-10",
   "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 13,
+  "upcoming_missing_time_count": 12,
   "past_unresolved": [
     {
       "date": "2026-09-12",
@@ -225,26 +225,6 @@
     },
     {
       "date": "2026-12-13",
-      "sport": "nar",
-      "venue": "佐賀",
-      "grade": "",
-      "name": "九州産グランプリ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "nar",
-      "venue": "金沢",
-      "grade": "",
-      "name": "中日杯",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "sport": "keirin",
       "venue": "佐世保",
       "grade": "GP",
@@ -329,6 +309,16 @@
       "venue": "浦和",
       "grade": "SⅠ",
       "name": "ゴールドカップ",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "sport": "nar",
+      "venue": "園田",
+      "grade": "JpnⅢ",
+      "name": "兵庫ゴールドトロフィー",
       "missing": [
         "time"
       ]

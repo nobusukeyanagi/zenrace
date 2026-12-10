@@ -5685,7 +5685,7 @@
     "venue": "園田",
     "grade": "重賞Ⅰ",
     "name": "園田金盃",
-    "winner": ""
+    "winner": "エイシンレオ"
   },
   {
     "date": "2026-12-09",
@@ -5694,7 +5694,7 @@
     "venue": "船橋",
     "grade": "SⅢ",
     "name": "船橋記念",
-    "winner": ""
+    "winner": "ハーフブルー"
   },
   {
     "date": "2026-12-11",
@@ -5725,16 +5725,7 @@
   },
   {
     "date": "2026-12-13",
-    "time": "",
-    "sport": "jra",
-    "venue": "阪神",
-    "grade": "GI",
-    "name": "阪神ジュベナイルF",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-13",
-    "time": "",
+    "time": "18:05",
     "sport": "nar",
     "venue": "佐賀",
     "grade": "",
@@ -5743,11 +5734,20 @@
   },
   {
     "date": "2026-12-13",
-    "time": "",
+    "time": "18:15",
     "sport": "nar",
     "venue": "金沢",
     "grade": "",
     "name": "中日杯",
+    "winner": ""
+  },
+  {
+    "date": "2026-12-13",
+    "time": "",
+    "sport": "jra",
+    "venue": "阪神",
+    "grade": "GI",
+    "name": "阪神ジュベナイルF",
     "winner": ""
   },
   {
