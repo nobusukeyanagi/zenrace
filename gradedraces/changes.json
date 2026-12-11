@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-10T15:03:04.707382+09:00",
-  "center_date": "2026-12-10",
+  "generated_at": "2026-12-11T16:54:02.114763+09:00",
+  "center_date": "2026-12-11",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 21,
-    "recent_verification": 2,
-    "upcoming": 18
+    "unresolved": 19,
+    "upcoming": 19
   },
-  "target_count": 39,
-  "change_count": 14,
+  "target_count": 38,
+  "change_count": 11,
   "changes": [
     {
       "date": "2026-09-12",
@@ -281,112 +280,31 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "園田",
-      "name": "園田金盃",
+      "date": "2026-12-11",
+      "sport": "boat",
+      "venue": "蒲郡",
+      "name": "オールジャパン竹島特別",
       "before": {
-        "date": "2026-12-09",
-        "time": "16:05",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "重賞Ⅰ",
-        "name": "園田金盃",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-09",
-        "time": "16:05",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "重賞Ⅰ",
-        "name": "園田金盃",
-        "winner": "エイシンレオ"
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=27",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-09",
-      "sport": "nar",
-      "venue": "船橋",
-      "name": "船橋記念",
-      "before": {
-        "date": "2026-12-09",
-        "time": "20:05",
-        "sport": "nar",
-        "venue": "船橋",
-        "grade": "SⅢ",
-        "name": "船橋記念",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-09",
-        "time": "20:05",
-        "sport": "nar",
-        "venue": "船橋",
-        "grade": "SⅢ",
-        "name": "船橋記念",
-        "winner": "ハーフブルー"
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F09&k_babaCode=19",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "nar",
-      "venue": "佐賀",
-      "name": "九州産グランプリ",
-      "before": {
-        "date": "2026-12-13",
+        "date": "2026-12-11",
         "time": "",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "九州産グランプリ",
+        "sport": "boat",
+        "venue": "蒲郡",
+        "grade": "GⅠ",
+        "name": "オールジャパン竹島特別",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-13",
-        "time": "18:05",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "九州産グランプリ",
+        "date": "2026-12-11",
+        "time": "20:45",
+        "sport": "boat",
+        "venue": "蒲郡",
+        "grade": "GⅠ",
+        "name": "オールジャパン竹島特別",
         "winner": ""
       },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F13&k_babaCode=32",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "nar",
-      "venue": "金沢",
-      "name": "中日杯",
-      "before": {
-        "date": "2026-12-13",
-        "time": "",
-        "sport": "nar",
-        "venue": "金沢",
-        "grade": "",
-        "name": "中日杯",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-13",
-        "time": "18:15",
-        "sport": "nar",
-        "venue": "金沢",
-        "grade": "",
-        "name": "中日杯",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F13&k_babaCode=22",
-      "note": "地方競馬公式レース情報"
+      "source": "ボートレース",
+      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=07&hd=20261211&rno=12",
+      "note": "BOAT RACE公式12R結果"
     }
   ]
 }
