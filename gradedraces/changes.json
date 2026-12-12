@@ -1,41 +1,15 @@
 {
-  "generated_at": "2026-12-11T16:54:02.114763+09:00",
-  "center_date": "2026-12-11",
+  "generated_at": "2026-12-12T16:58:53.075486+09:00",
+  "center_date": "2026-12-12",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 19,
-    "upcoming": 19
+    "recent_verification": 1,
+    "upcoming": 22
   },
-  "target_count": 38,
-  "change_count": 11,
+  "target_count": 41,
+  "change_count": 13,
   "changes": [
-    {
-      "date": "2026-09-12",
-      "sport": "jra",
-      "venue": "阪神",
-      "name": "チャレンジC",
-      "before": {
-        "date": "2026-09-12",
-        "time": "",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GⅢ",
-        "name": "チャレンジC",
-        "winner": "ジョバンニ"
-      },
-      "after": {
-        "date": "2026-09-12",
-        "time": "",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GIII",
-        "name": "チャレンジC",
-        "winner": "ジョバンニ"
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
     {
       "date": "2026-10-10",
       "sport": "jra",
@@ -156,7 +130,7 @@
         "venue": "中京",
         "grade": "GⅢ",
         "name": "中日新聞杯",
-        "winner": ""
+        "winner": "ライヒスアドラー"
       },
       "after": {
         "date": "2026-12-12",
@@ -165,7 +139,7 @@
         "venue": "中京",
         "grade": "GIII",
         "name": "中日新聞杯",
-        "winner": ""
+        "winner": "ライヒスアドラー"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -280,13 +254,94 @@
       "note": "JRA重賞一覧"
     },
     {
+      "date": "2026-12-26",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "ホープフルS",
+      "before": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅠ",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GI",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "note": "JRA重賞一覧"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "jra",
+      "venue": "阪神",
+      "name": "阪神C",
+      "before": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "阪神",
+        "grade": "GⅡ",
+        "name": "阪神C",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "阪神",
+        "grade": "GII",
+        "name": "阪神C",
+        "winner": ""
+      },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "note": "JRA重賞一覧"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "ホープフルS",
+      "before": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GI",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "16:25",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GI",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html",
+      "note": "JRA競馬番組"
+    },
+    {
       "date": "2026-12-11",
       "sport": "boat",
       "venue": "蒲郡",
       "name": "オールジャパン竹島特別",
       "before": {
         "date": "2026-12-11",
-        "time": "",
+        "time": "20:45",
         "sport": "boat",
         "venue": "蒲郡",
         "grade": "GⅠ",
@@ -300,7 +355,7 @@
         "venue": "蒲郡",
         "grade": "GⅠ",
         "name": "オールジャパン竹島特別",
-        "winner": ""
+        "winner": "椎名 豊"
       },
       "source": "ボートレース",
       "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=07&hd=20261211&rno=12",

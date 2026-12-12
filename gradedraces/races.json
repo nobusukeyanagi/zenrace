@@ -4036,7 +4036,7 @@
     "time": "",
     "sport": "jra",
     "venue": "阪神",
-    "grade": "GIII",
+    "grade": "GⅢ",
     "name": "チャレンジC",
     "winner": "ジョバンニ"
   },
@@ -5703,7 +5703,7 @@
     "venue": "蒲郡",
     "grade": "GⅠ",
     "name": "オールジャパン竹島特別",
-    "winner": ""
+    "winner": "椎名 豊"
   },
   {
     "date": "2026-12-12",
@@ -5712,7 +5712,7 @@
     "venue": "中京",
     "grade": "GIII",
     "name": "中日新聞杯",
-    "winner": ""
+    "winner": "ライヒスアドラー"
   },
   {
     "date": "2026-12-13",
@@ -5869,6 +5869,15 @@
   },
   {
     "date": "2026-12-26",
+    "time": "16:25",
+    "sport": "jra",
+    "venue": "中山",
+    "grade": "GI",
+    "name": "ホープフルS",
+    "winner": ""
+  },
+  {
+    "date": "2026-12-26",
     "time": "",
     "sport": "jra",
     "venue": "中山",
@@ -5880,17 +5889,8 @@
     "date": "2026-12-26",
     "time": "",
     "sport": "jra",
-    "venue": "中山",
-    "grade": "GⅠ",
-    "name": "ホープフルS",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-26",
-    "time": "",
-    "sport": "jra",
     "venue": "阪神",
-    "grade": "GⅡ",
+    "grade": "GII",
     "name": "阪神C",
     "winner": ""
   },

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T16:54:02.114783+09:00",
+  "generated_at": "2026-12-12T16:58:53.075506+09:00",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 19,
-    "upcoming": 19
+    "recent_verification": 1,
+    "upcoming": 22
   },
   "sources": [
     {
       "name": "JRA",
       "ok": true,
-      "patch_count": 17,
+      "patch_count": 20,
       "fetched_urls": [
         "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/9/0912.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0919.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/10/1010.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/10/1018.html",
@@ -24,7 +24,10 @@
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1219.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1220.html"
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1220.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html"
       ],
       "warnings": [],
       "error": ""
@@ -51,7 +54,9 @@
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=18",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=18&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F24&k_babaCode=27",
-        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=27&k_nenndo=2026"
+        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=27&k_nenndo=2026",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F26&k_babaCode=31",
+        "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=31&k_nenndo=2026"
       ],
       "warnings": [
         "地方競馬重賞一覧の本文を十分に確認できませんでした。個別レース情報の取得は継続します。"

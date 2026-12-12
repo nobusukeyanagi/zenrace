@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-11T16:54:02.115323+09:00",
-  "center_date": "2026-12-11",
-  "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 12,
+  "generated_at": "2026-12-12T16:58:53.075835+09:00",
+  "center_date": "2026-12-12",
+  "past_unresolved_count": 18,
+  "upcoming_missing_time_count": 15,
   "past_unresolved": [
-    {
-      "date": "2026-09-12",
-      "sport": "jra",
-      "venue": "阪神",
-      "grade": "GIII",
-      "name": "チャレンジC",
-      "missing": [
-        "time"
-      ]
-    },
     {
       "date": "2026-09-19",
       "sport": "jra",
@@ -319,6 +309,36 @@
       "venue": "唐津",
       "grade": "GⅢ",
       "name": "",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "jra",
+      "venue": "中山",
+      "grade": "J・GⅠ",
+      "name": "J ・ GI 中山大障害",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "jra",
+      "venue": "阪神",
+      "grade": "GII",
+      "name": "阪神C",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "nar",
+      "venue": "高知",
+      "grade": "",
+      "name": "金の鞍賞",
       "missing": [
         "time"
       ]
