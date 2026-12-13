@@ -5761,7 +5761,7 @@
   },
   {
     "date": "2026-12-16",
-    "time": "",
+    "time": "20:10",
     "sport": "nar",
     "venue": "川崎",
     "grade": "JpnⅠ",
@@ -5905,10 +5905,10 @@
   },
   {
     "date": "2026-12-27",
-    "time": "",
+    "time": "14:35",
     "sport": "jra",
     "venue": "中山",
-    "grade": "GⅠ",
+    "grade": "GI",
     "name": "有馬記念",
     "winner": ""
   },

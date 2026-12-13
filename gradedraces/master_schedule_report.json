@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:56:15.664132+09:00",
-  "base_date": "2026-12-12",
+  "generated_at": "2026-12-13T15:08:22.666233+09:00",
+  "base_date": "2026-12-13",
   "calendar_years": [
     2026,
     2027
@@ -13,7 +13,7 @@
   "new_addition_end": "2027-01-31",
   "added_count": 0,
   "deferred_addition_count": 130,
-  "updated_count": 10,
+  "updated_count": 11,
   "registered_only_count": 0,
   "duplicate_count": 0,
   "additions": [],
@@ -1454,30 +1454,6 @@
       "type": "master_updated",
       "match_type": "exact",
       "before": {
-        "date": "2026-09-12",
-        "time": "",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GIII",
-        "name": "チャレンジC",
-        "winner": "ジョバンニ"
-      },
-      "after": {
-        "date": "2026-09-12",
-        "time": "",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GⅢ",
-        "name": "チャレンジC",
-        "winner": "ジョバンニ"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-09-12:チャレンジc"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
         "date": "2026-10-10",
         "time": "",
         "sport": "jra",
@@ -1580,7 +1556,7 @@
         "venue": "中京",
         "grade": "GIII",
         "name": "中日新聞杯",
-        "winner": ""
+        "winner": "ライヒスアドラー"
       },
       "after": {
         "date": "2026-12-12",
@@ -1689,6 +1665,54 @@
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-20:朝日杯フューチュリティs"
+    },
+    {
+      "type": "master_updated",
+      "match_type": "exact",
+      "before": {
+        "date": "2026-12-26",
+        "time": "16:25",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GI",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "16:25",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅠ",
+        "name": "ホープフルS",
+        "winner": ""
+      },
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "source_id": "jra:2026:2026-12-26:ホープフルs"
+    },
+    {
+      "type": "master_updated",
+      "match_type": "exact",
+      "before": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "阪神",
+        "grade": "GII",
+        "name": "阪神C",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "",
+        "sport": "jra",
+        "venue": "阪神",
+        "grade": "GⅡ",
+        "name": "阪神C",
+        "winner": ""
+      },
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "source_id": "jra:2026:2026-12-26:阪神c"
     }
   ],
   "registered_only": [],
