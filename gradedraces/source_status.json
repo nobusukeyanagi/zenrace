@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T15:10:54.458724+09:00",
+  "generated_at": "2026-12-14T15:01:09.596095+09:00",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 18,
-    "recent_verification": 1,
-    "upcoming": 25
+    "unresolved": 22,
+    "recent_verification": 5,
+    "upcoming": 20
   },
   "sources": [
     {
       "name": "JRA",
       "ok": true,
-      "patch_count": 22,
+      "patch_count": 20,
       "fetched_urls": [
         "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0919.html",
@@ -20,7 +20,6 @@
         "https://www.jra.go.jp/keiba/calendar2026/2026/11/1123.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/11/1129.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1206.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1212.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1213.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1219.html",

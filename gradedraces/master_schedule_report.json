@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:08:22.666233+09:00",
-  "base_date": "2026-12-13",
+  "generated_at": "2026-12-14T14:58:30.909320+09:00",
+  "base_date": "2026-12-14",
   "calendar_years": [
     2026,
     2027
@@ -13,7 +13,7 @@
   "new_addition_end": "2027-01-31",
   "added_count": 0,
   "deferred_addition_count": 130,
-  "updated_count": 11,
+  "updated_count": 12,
   "registered_only_count": 0,
   "duplicate_count": 0,
   "additions": [],
@@ -1589,7 +1589,7 @@
         "venue": "中山",
         "grade": "GⅢ",
         "name": "カペラS",
-        "winner": ""
+        "winner": "エコロレーヴ"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-13:カペラs"
@@ -1613,7 +1613,7 @@
         "venue": "阪神",
         "grade": "GⅠ",
         "name": "阪神ジュベナイルF",
-        "winner": ""
+        "winner": "ジーティーマイカ"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-13:阪神ジュベナイルf"
@@ -1713,6 +1713,30 @@
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-26:阪神c"
+    },
+    {
+      "type": "master_updated",
+      "match_type": "exact",
+      "before": {
+        "date": "2026-12-27",
+        "time": "14:35",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GI",
+        "name": "有馬記念",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-27",
+        "time": "14:35",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅠ",
+        "name": "有馬記念",
+        "winner": ""
+      },
+      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
+      "source_id": "jra:2026:2026-12-27:有馬記念"
     }
   ],
   "registered_only": [],
