@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T21:21:04.063246+09:00",
-  "center_date": "2026-12-15",
+  "generated_at": "2026-12-16T16:35:47.886995+09:00",
+  "center_date": "2026-12-16",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 20,
-    "upcoming": 22
+    "upcoming": 26
   },
-  "target_count": 42,
+  "target_count": 46,
   "change_count": 10,
   "changes": [
     {

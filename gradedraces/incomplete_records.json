@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T21:21:04.063688+09:00",
-  "center_date": "2026-12-15",
+  "generated_at": "2026-12-16T16:35:47.887468+09:00",
+  "center_date": "2026-12-16",
   "past_unresolved_count": 20,
-  "upcoming_missing_time_count": 17,
+  "upcoming_missing_time_count": 21,
   "past_unresolved": [
     {
       "date": "2026-09-19",
@@ -380,6 +380,46 @@
       "venue": "帯広",
       "grade": "BG2",
       "name": "ヤングチャンピオンシップ",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "nar",
+      "venue": "大井",
+      "grade": "SⅢ",
+      "name": "東京シンデレラマイル",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "nar",
+      "venue": "帯広",
+      "grade": "BG1",
+      "name": "ばんえいダービー",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "nar",
+      "venue": "笠松",
+      "grade": "SPⅠ",
+      "name": "ライデンリーダー記念",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "keirin",
+      "venue": "いわき平",
+      "grade": "GP",
+      "name": "KEIRINグランプリ2026",
       "missing": [
         "time"
       ]

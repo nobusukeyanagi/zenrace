@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T21:18:22.583064+09:00",
-  "base_date": "2026-12-15",
+  "generated_at": "2026-12-16T16:33:03.124211+09:00",
+  "base_date": "2026-12-16",
   "calendar_years": [
     2026,
     2027
@@ -13,7 +13,7 @@
   "new_addition_end": "2027-01-31",
   "added_count": 0,
   "deferred_addition_count": 130,
-  "updated_count": 11,
+  "updated_count": 10,
   "registered_only_count": 0,
   "duplicate_count": 0,
   "additions": [],
@@ -1545,30 +1545,6 @@
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-06:チャンピオンズc"
-    },
-    {
-      "type": "master_updated",
-      "match_type": "exact",
-      "before": {
-        "date": "2026-12-13",
-        "time": "10:00",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "カペラS",
-        "winner": "エコロレーヴ"
-      },
-      "after": {
-        "date": "2026-12-13",
-        "time": "10:00",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GⅢ",
-        "name": "カペラS",
-        "winner": "エコロレーヴ"
-      },
-      "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "source_id": "jra:2026:2026-12-13:カペラs"
     },
     {
       "type": "master_updated",
