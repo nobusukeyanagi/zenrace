@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-17T07:53:01.333514+09:00",
+  "generated_at": "2026-12-18T05:09:07.190468+09:00",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 21,
-    "recent_verification": 1,
+    "unresolved": 20,
     "upcoming": 33
   },
   "sources": [
@@ -43,7 +42,6 @@
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=22&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F06&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=32&k_nenndo=2026",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F16&k_babaCode=21",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F20&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=24",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=24&k_nenndo=2026",
@@ -79,12 +77,12 @@
     {
       "name": "ボートレース",
       "ok": true,
-      "patch_count": 0,
+      "patch_count": 1,
       "fetched_urls": [
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=01",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=02",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=03",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=22&hd=20261218",
+        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=22&hd=20261218&rno=12",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261225",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=12&hd=20261231"
