@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T05:16:16.068387+09:00",
-  "center_date": "2026-12-19",
+  "generated_at": "2026-12-20T04:27:59.917953+09:00",
+  "center_date": "2026-12-20",
   "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 27,
+  "upcoming_missing_time_count": 25,
   "past_unresolved": [
     {
       "date": "2026-09-23",
@@ -204,26 +204,6 @@
     }
   ],
   "upcoming_missing_time": [
-    {
-      "date": "2026-12-20",
-      "sport": "boat",
-      "venue": "大村",
-      "grade": "SG",
-      "name": "グランプリ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "boat",
-      "venue": "大村",
-      "grade": "SG",
-      "name": "グランプリシリーズ",
-      "missing": [
-        "time"
-      ]
-    },
     {
       "date": "2026-12-22",
       "sport": "keirin",

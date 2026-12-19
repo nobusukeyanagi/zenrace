@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T05:16:16.067969+09:00",
-  "center_date": "2026-12-19",
+  "generated_at": "2026-12-20T04:27:59.917597+09:00",
+  "center_date": "2026-12-20",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 20,
+    "unresolved": 19,
     "recent_verification": 1,
-    "upcoming": 32
+    "upcoming": 31
   },
-  "target_count": 52,
-  "change_count": 11,
+  "target_count": 51,
+  "change_count": 12,
   "changes": [
     {
       "date": "2026-10-10",
@@ -157,7 +157,7 @@
         "venue": "中山",
         "grade": "GⅢ",
         "name": "ターコイズS",
-        "winner": ""
+        "winner": "ジョイフルニュース"
       },
       "after": {
         "date": "2026-12-19",
@@ -166,7 +166,7 @@
         "venue": "中山",
         "grade": "GIII",
         "name": "ターコイズS",
-        "winner": ""
+        "winner": "ジョイフルニュース"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -281,30 +281,57 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "sport": "boat",
-      "venue": "福岡",
-      "name": "",
+      "venue": "大村",
+      "name": "グランプリ",
       "before": {
-        "date": "2026-12-18",
-        "time": "16:30",
+        "date": "2026-12-20",
+        "time": "",
         "sport": "boat",
-        "venue": "福岡",
-        "grade": "GⅢ",
-        "name": "",
+        "venue": "大村",
+        "grade": "SG",
+        "name": "グランプリ",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-18",
-        "time": "16:30",
+        "date": "2026-12-20",
+        "time": "20:40",
         "sport": "boat",
-        "venue": "福岡",
-        "grade": "GⅢ",
-        "name": "",
-        "winner": "益田 啓司"
+        "venue": "大村",
+        "grade": "SG",
+        "name": "グランプリ",
+        "winner": ""
       },
       "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=22&hd=20261218&rno=12",
+      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=24&hd=20261220&rno=12",
+      "note": "BOAT RACE公式12R結果"
+    },
+    {
+      "date": "2026-12-20",
+      "sport": "boat",
+      "venue": "大村",
+      "name": "グランプリシリーズ",
+      "before": {
+        "date": "2026-12-20",
+        "time": "",
+        "sport": "boat",
+        "venue": "大村",
+        "grade": "SG",
+        "name": "グランプリシリーズ",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-20",
+        "time": "20:40",
+        "sport": "boat",
+        "venue": "大村",
+        "grade": "SG",
+        "name": "グランプリシリーズ",
+        "winner": ""
+      },
+      "source": "ボートレース",
+      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=24&hd=20261220&rno=12",
       "note": "BOAT RACE公式12R結果"
     }
   ]

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T05:16:16.067991+09:00",
+  "generated_at": "2026-12-20T04:27:59.917617+09:00",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 20,
+    "unresolved": 19,
     "recent_verification": 1,
-    "upcoming": 32
+    "upcoming": 31
   },
   "sources": [
     {
@@ -77,13 +77,12 @@
     {
       "name": "ボートレース",
       "ok": true,
-      "patch_count": 1,
+      "patch_count": 2,
       "fetched_urls": [
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=01",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=02",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=03",
-        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=22&hd=20261218&rno=12",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261220",
+        "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=24&hd=20261220&rno=12",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261225",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=12&hd=20261231"
       ],
