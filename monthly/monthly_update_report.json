@@ -1,45 +1,38 @@
 {
-  "generated_at": "2026-12-20T04:39:39.218364+09:00",
+  "generated_at": "2026-12-21T04:57:39.046487+09:00",
   "mode": "smart",
-  "target_date": "2026-12-20",
+  "target_date": "2026-12-21",
   "refresh_window": {
-    "start": "2026-12-19",
-    "end": "2027-01-03",
+    "start": "2026-12-20",
+    "end": "2027-01-04",
     "policy": "前日＋当日から14日後"
   },
   "unresolved_window": {
-    "start": "2026-09-21",
-    "end": "2026-12-18",
+    "start": "2026-09-22",
+    "end": "2026-12-19",
     "policy": "過去90日以内の取得失敗を再確認"
   },
   "new_addition_window": {
-    "start": "2027-01-04",
+    "start": "2027-01-05",
     "end": "2027-01-31",
     "policy": "翌月末までの公式月間表に新規開催があれば追加"
   },
-  "before_count": 9703,
-  "after_count": 9724,
+  "before_count": 9724,
+  "after_count": 9741,
   "changed": true,
   "refreshed_date_count": 16,
   "refreshed_dates": [
     {
-      "date": "2026-12-19",
-      "before_count": 28,
-      "after_count": 28,
+      "date": "2026-12-20",
+      "before_count": 30,
+      "after_count": 30,
       "changed": false,
       "failed_sports": []
     },
     {
-      "date": "2026-12-20",
-      "before_count": 27,
-      "after_count": 30,
-      "changed": true,
-      "failed_sports": []
-    },
-    {
       "date": "2026-12-21",
-      "before_count": 20,
-      "after_count": 24,
+      "before_count": 24,
+      "after_count": 26,
       "changed": true,
       "failed_sports": [
         "jra"
@@ -47,8 +40,8 @@
     },
     {
       "date": "2026-12-22",
-      "before_count": 17,
-      "after_count": 23,
+      "before_count": 23,
+      "after_count": 26,
       "changed": true,
       "failed_sports": [
         "jra"
@@ -56,6 +49,15 @@
     },
     {
       "date": "2026-12-23",
+      "before_count": 21,
+      "after_count": 27,
+      "changed": true,
+      "failed_sports": [
+        "jra"
+      ]
+    },
+    {
+      "date": "2026-12-24",
       "before_count": 18,
       "after_count": 21,
       "changed": true,
@@ -64,19 +66,10 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "before_count": 15,
-      "after_count": 18,
-      "changed": true,
-      "failed_sports": [
-        "jra"
-      ]
-    },
-    {
       "date": "2026-12-25",
-      "before_count": 14,
+      "before_count": 17,
       "after_count": 17,
-      "changed": true,
+      "changed": false,
       "failed_sports": [
         "jra"
       ]
@@ -151,12 +144,19 @@
     },
     {
       "date": "2027-01-03",
-      "before_count": 13,
+      "before_count": 12,
       "after_count": 12,
-      "changed": true,
+      "changed": false,
       "failed_sports": [
         "jra"
       ]
+    },
+    {
+      "date": "2027-01-04",
+      "before_count": 11,
+      "after_count": 14,
+      "changed": true,
+      "failed_sports": []
     }
   ],
   "retried_unresolved_count": 60,
@@ -582,7 +582,7 @@
       "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1218.html"
     }
   ],
-  "unresolved_before_count": 71,
+  "unresolved_before_count": 72,
   "unresolved_after_count": 72,
   "new_addition_count": 0,
   "new_additions": [],
@@ -635,7 +635,7 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 341,
+      "entry_count": 342,
       "fetched_urls": [
         "https://www.keirin.jp/sp/raceschedule?scyy=2026&scym=12",
         "https://www.keirin.jp/sp/raceschedule?scyy=2027&scym=01"
@@ -652,12 +652,6 @@
       "entry_count": 64,
       "fetched_urls": [
         "https://autorace.jp/calendar/first/schedule.pdf",
-        "https://autorace.jp/race_info/Program/kawaguchi/2026-12-19",
-        "https://autorace.jp/race_info/Program/isesaki/2026-12-19",
-        "https://autorace.jp/race_info/Program/hamamatsu/2026-12-19",
-        "https://autorace.jp/race_info/Program/iizuka/2026-12-19",
-        "https://autorace.jp/race_info/Program/sanyo/2026-12-19",
-        "https://autorace.jp/race_info/Program/sanyo/2026-12-19_01",
         "https://autorace.jp/race_info/Program/kawaguchi/2026-12-20",
         "https://autorace.jp/race_info/Program/isesaki/2026-12-20",
         "https://autorace.jp/race_info/Program/hamamatsu/2026-12-20",
@@ -747,7 +741,13 @@
         "https://autorace.jp/race_info/Program/hamamatsu/2027-01-03",
         "https://autorace.jp/race_info/Program/iizuka/2027-01-03",
         "https://autorace.jp/race_info/Program/sanyo/2027-01-03",
-        "https://autorace.jp/race_info/Program/sanyo/2027-01-03_01"
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-03_01",
+        "https://autorace.jp/race_info/Program/kawaguchi/2027-01-04",
+        "https://autorace.jp/race_info/Program/isesaki/2027-01-04",
+        "https://autorace.jp/race_info/Program/hamamatsu/2027-01-04",
+        "https://autorace.jp/race_info/Program/iizuka/2027-01-04",
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-04",
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-04_01"
       ],
       "warnings": [],
       "error": "オートレース日程PDFに対象月が見つかりませんでした"
@@ -758,7 +758,7 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 64,
+      "entry_count": 60,
       "fetched_urls": [
         "https://www.boatrace.jp/owpc/pc/race/monthlyschedule?ym=202612",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=03&hd=20261201",
@@ -804,20 +804,22 @@
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=15&hd=20261218",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=22&hd=20261218",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=10&hd=20261219",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=02&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=05&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=06&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=07&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=09&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=11&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=14&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=16&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=17&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=19&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=21&hd=20261220",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261220",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=01&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=02&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=06&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=07&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=09&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=11&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=16&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=19&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=20&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=21&hd=20261221",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261221",
         "https://www.boatrace.jp/owpc/pc/race/monthlyschedule?ym=202701"
       ],
       "warnings": [],
@@ -829,12 +831,9 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 105,
+      "entry_count": 109,
       "fetched_urls": [
         "https://www.keiba.go.jp/KeibaWeb/MonthlyConveneInfo/MonthlyConveneInfoTop?k_year=2026&k_month=12",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F19&k_babaCode=03",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F19&k_babaCode=31",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F19&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F20&k_babaCode=03",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F20&k_babaCode=11",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F20&k_babaCode=31",
@@ -897,7 +896,10 @@
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F03&k_babaCode=21",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F03&k_babaCode=24",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F03&k_babaCode=27",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F03&k_babaCode=32"
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F03&k_babaCode=32",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F04&k_babaCode=03",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F04&k_babaCode=21",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F04&k_babaCode=24"
       ],
       "warnings": [],
       "error": ""
@@ -908,9 +910,8 @@
       "attempts": 77,
       "success_count": 4,
       "failure_count": 73,
-      "entry_count": 10,
+      "entry_count": 9,
       "fetched_urls": [
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1219.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1220.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1221.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html",
@@ -926,6 +927,7 @@
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0101.html",
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0102.html",
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0103.html",
+        "https://www.jra.go.jp/keiba/calendar2027/2027/1/0104.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0923.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0924.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0925.html",

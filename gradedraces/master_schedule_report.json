@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:24:53.565287+09:00",
-  "base_date": "2026-12-20",
+  "generated_at": "2026-12-21T04:41:34.416905+09:00",
+  "base_date": "2026-12-21",
   "calendar_years": [
     2026,
     2027
@@ -1580,7 +1580,7 @@
         "venue": "中山",
         "grade": "GIII",
         "name": "ターコイズS",
-        "winner": ""
+        "winner": "ジョイフルニュース"
       },
       "after": {
         "date": "2026-12-19",
@@ -1613,7 +1613,7 @@
         "venue": "阪神",
         "grade": "GⅠ",
         "name": "朝日杯フューチュリティS",
-        "winner": ""
+        "winner": "シェフザーデ"
       },
       "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
       "source_id": "jra:2026:2026-12-20:朝日杯フューチュリティs"
