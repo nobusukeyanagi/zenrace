@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-21T04:44:52.372159+09:00",
-  "center_date": "2026-12-21",
+  "generated_at": "2026-12-22T07:50:06.775518+09:00",
+  "center_date": "2026-12-22",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 22,
-    "recent_verification": 4,
+    "unresolved": 19,
     "upcoming": 29
   },
-  "target_count": 52,
-  "change_count": 19,
+  "target_count": 48,
+  "change_count": 10,
   "changes": [
     {
       "date": "2026-10-10",
@@ -146,33 +145,6 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-20",
-      "sport": "jra",
-      "venue": "阪神",
-      "name": "朝日杯フューチュリティS",
-      "before": {
-        "date": "2026-12-20",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GⅠ",
-        "name": "朝日杯フューチュリティS",
-        "winner": "シェフザーデ"
-      },
-      "after": {
-        "date": "2026-12-20",
-        "time": "15:40",
-        "sport": "jra",
-        "venue": "阪神",
-        "grade": "GI",
-        "name": "朝日杯フューチュリティS",
-        "winner": "シェフザーデ"
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
-    {
       "date": "2026-12-26",
       "sport": "jra",
       "venue": "中山",
@@ -260,64 +232,10 @@
       "name": "中山金杯",
       "before": {
         "date": "2027-01-04",
-        "time": "",
+        "time": "15:30",
         "sport": "jra",
         "venue": "中山",
         "grade": "GⅢ",
-        "name": "中山金杯",
-        "winner": ""
-      },
-      "after": {
-        "date": "2027-01-04",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
-        "name": "中山金杯",
-        "winner": ""
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
-    {
-      "date": "2027-01-04",
-      "sport": "jra",
-      "venue": "京都",
-      "name": "京都金杯",
-      "before": {
-        "date": "2027-01-04",
-        "time": "",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GⅢ",
-        "name": "京都金杯",
-        "winner": ""
-      },
-      "after": {
-        "date": "2027-01-04",
-        "time": "",
-        "sport": "jra",
-        "venue": "京都",
-        "grade": "GIII",
-        "name": "京都金杯",
-        "winner": ""
-      },
-      "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
-      "note": "JRA重賞一覧"
-    },
-    {
-      "date": "2027-01-04",
-      "sport": "jra",
-      "venue": "中山",
-      "name": "中山金杯",
-      "before": {
-        "date": "2027-01-04",
-        "time": "",
-        "sport": "jra",
-        "venue": "中山",
-        "grade": "GIII",
         "name": "中山金杯",
         "winner": ""
       },
@@ -331,8 +249,8 @@
         "winner": ""
       },
       "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/keiba/calendar2027/2027/1/0104.html",
-      "note": "JRA競馬番組"
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
+      "note": "JRA重賞一覧"
     },
     {
       "date": "2027-01-04",
@@ -341,10 +259,10 @@
       "name": "京都金杯",
       "before": {
         "date": "2027-01-04",
-        "time": "",
+        "time": "16:10",
         "sport": "jra",
         "venue": "京都",
-        "grade": "GIII",
+        "grade": "GⅢ",
         "name": "京都金杯",
         "winner": ""
       },
@@ -358,170 +276,8 @@
         "winner": ""
       },
       "source": "JRA",
-      "evidence_url": "https://www.jra.go.jp/keiba/calendar2027/2027/1/0104.html",
-      "note": "JRA競馬番組"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "nar",
-      "venue": "佐賀",
-      "name": "佐賀2歳優駿",
-      "before": {
-        "date": "2026-12-20",
-        "time": "18:05",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "佐賀2歳優駿",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-20",
-        "time": "18:05",
-        "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "佐賀2歳優駿",
-        "winner": "リケアルンバ"
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F20&k_babaCode=32",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-23",
-      "sport": "nar",
-      "venue": "名古屋",
-      "name": "名古屋大賞典",
-      "before": {
-        "date": "2026-12-23",
-        "time": "",
-        "sport": "nar",
-        "venue": "名古屋",
-        "grade": "JpnⅢ",
-        "name": "名古屋大賞典",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-23",
-        "time": "19:35",
-        "sport": "nar",
-        "venue": "名古屋",
-        "grade": "JpnⅢ",
-        "name": "名古屋大賞典",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=24",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-23",
-      "sport": "nar",
-      "venue": "浦和",
-      "name": "ゴールドカップ",
-      "before": {
-        "date": "2026-12-23",
-        "time": "",
-        "sport": "nar",
-        "venue": "浦和",
-        "grade": "SⅠ",
-        "name": "ゴールドカップ",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-23",
-        "time": "17:45",
-        "sport": "nar",
-        "venue": "浦和",
-        "grade": "SⅠ",
-        "name": "ゴールドカップ",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=18",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-24",
-      "sport": "nar",
-      "venue": "園田",
-      "name": "兵庫ゴールドトロフィー",
-      "before": {
-        "date": "2026-12-24",
-        "time": "",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "JpnⅢ",
-        "name": "兵庫ゴールドトロフィー",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-24",
-        "time": "16:15",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "JpnⅢ",
-        "name": "兵庫ゴールドトロフィー",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F24&k_babaCode=27",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "boat",
-      "venue": "大村",
-      "name": "グランプリ",
-      "before": {
-        "date": "2026-12-20",
-        "time": "20:40",
-        "sport": "boat",
-        "venue": "大村",
-        "grade": "SG",
-        "name": "グランプリ",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-20",
-        "time": "20:40",
-        "sport": "boat",
-        "venue": "大村",
-        "grade": "SG",
-        "name": "グランプリ",
-        "winner": "山田 康二"
-      },
-      "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=24&hd=20261220&rno=12",
-      "note": "BOAT RACE公式12R結果"
-    },
-    {
-      "date": "2026-12-20",
-      "sport": "boat",
-      "venue": "大村",
-      "name": "グランプリシリーズ",
-      "before": {
-        "date": "2026-12-20",
-        "time": "20:40",
-        "sport": "boat",
-        "venue": "大村",
-        "grade": "SG",
-        "name": "グランプリシリーズ",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-20",
-        "time": "20:40",
-        "sport": "boat",
-        "venue": "大村",
-        "grade": "SG",
-        "name": "グランプリシリーズ",
-        "winner": "山田 康二"
-      },
-      "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=24&hd=20261220&rno=12",
-      "note": "BOAT RACE公式12R結果"
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
+      "note": "JRA重賞一覧"
     }
   ]
 }
