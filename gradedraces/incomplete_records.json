@@ -1,20 +1,9 @@
 {
-  "generated_at": "2026-12-22T07:50:06.775836+09:00",
-  "center_date": "2026-12-22",
+  "generated_at": "2026-12-23T06:11:34.505640+09:00",
+  "center_date": "2026-12-23",
   "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 22,
+  "upcoming_missing_time_count": 20,
   "past_unresolved": [
-    {
-      "date": "2026-09-23",
-      "sport": "auto",
-      "venue": "伊勢崎",
-      "grade": "特GⅠ",
-      "name": "共同通信社杯プレミアムカップ",
-      "missing": [
-        "time",
-        "winner"
-      ]
-    },
     {
       "date": "2026-10-10",
       "sport": "jra",
@@ -201,9 +190,7 @@
         "time",
         "winner"
       ]
-    }
-  ],
-  "upcoming_missing_time": [
+    },
     {
       "date": "2026-12-22",
       "sport": "keirin",
@@ -211,9 +198,12 @@
       "grade": "GP",
       "name": "",
       "missing": [
-        "time"
+        "time",
+        "winner"
       ]
-    },
+    }
+  ],
+  "upcoming_missing_time": [
     {
       "date": "2026-12-25",
       "sport": "boat",
@@ -270,16 +260,6 @@
       "venue": "水沢",
       "grade": "M2",
       "name": "金杯",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "sport": "nar",
-      "venue": "金沢",
-      "grade": "",
-      "name": "金沢ファンセレクトカップ2026",
       "missing": [
         "time"
       ]
