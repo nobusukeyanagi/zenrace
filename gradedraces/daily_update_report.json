@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:11:34.618584+09:00",
-  "base_date": "2026-12-23",
+  "generated_at": "2026-12-24T06:01:10.236789+09:00",
+  "base_date": "2026-12-24",
   "steps": [
     {
       "command": [
@@ -44,17 +44,17 @@
     }
   ],
   "summary": {
-    "master_official_records": 326,
+    "master_official_records": 45,
     "master_added": 0,
-    "master_deferred_additions": 130,
+    "master_deferred_additions": 0,
     "master_new_addition_end": "2027-01-31",
-    "master_updated": 10,
+    "master_updated": 0,
     "master_review_required": 0,
     "master_duplicates": 0,
-    "detail_targets": 47,
-    "detail_changes": 11,
+    "detail_targets": 48,
+    "detail_changes": 3,
     "past_unresolved": 19,
     "upcoming_missing_time": 20,
-    "detail_source_failures": 0
+    "detail_source_failures": 1
   }
 }

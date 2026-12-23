@@ -1,49 +1,40 @@
 {
-  "generated_at": "2026-12-23T06:24:23.027661+09:00",
+  "generated_at": "2026-12-24T06:13:22.591368+09:00",
   "mode": "smart",
-  "target_date": "2026-12-23",
+  "target_date": "2026-12-24",
   "refresh_window": {
-    "start": "2026-12-22",
-    "end": "2027-01-06",
+    "start": "2026-12-23",
+    "end": "2027-01-07",
     "policy": "前日＋当日から14日後"
   },
   "unresolved_window": {
-    "start": "2026-09-24",
-    "end": "2026-12-21",
+    "start": "2026-09-25",
+    "end": "2026-12-22",
     "policy": "過去90日以内の取得失敗を再確認"
   },
   "new_addition_window": {
-    "start": "2027-01-07",
+    "start": "2027-01-08",
     "end": "2027-01-31",
     "policy": "翌月末までの公式月間表に新規開催があれば追加"
   },
-  "before_count": 9754,
-  "after_count": 9776,
+  "before_count": 9776,
+  "after_count": 9789,
   "changed": true,
   "refreshed_date_count": 16,
   "refreshed_dates": [
     {
-      "date": "2026-12-22",
-      "before_count": 27,
-      "after_count": 27,
+      "date": "2026-12-23",
+      "before_count": 31,
+      "after_count": 31,
       "changed": false,
       "failed_sports": [
         "jra"
       ]
     },
     {
-      "date": "2026-12-23",
-      "before_count": 28,
-      "after_count": 31,
-      "changed": true,
-      "failed_sports": [
-        "jra"
-      ]
-    },
-    {
       "date": "2026-12-24",
-      "before_count": 25,
-      "after_count": 28,
+      "before_count": 28,
+      "after_count": 30,
       "changed": true,
       "failed_sports": [
         "jra"
@@ -51,8 +42,8 @@
     },
     {
       "date": "2026-12-25",
-      "before_count": 18,
-      "after_count": 25,
+      "before_count": 25,
+      "after_count": 27,
       "changed": true,
       "failed_sports": [
         "jra"
@@ -60,22 +51,26 @@
     },
     {
       "date": "2026-12-26",
-      "before_count": 13,
-      "after_count": 16,
+      "before_count": 16,
+      "after_count": 19,
       "changed": true,
-      "failed_sports": []
+      "failed_sports": [
+        "jra"
+      ]
     },
     {
       "date": "2026-12-27",
-      "before_count": 13,
-      "after_count": 17,
+      "before_count": 17,
+      "after_count": 19,
       "changed": true,
-      "failed_sports": []
+      "failed_sports": [
+        "jra"
+      ]
     },
     {
       "date": "2026-12-28",
-      "before_count": 12,
-      "after_count": 13,
+      "before_count": 13,
+      "after_count": 15,
       "changed": true,
       "failed_sports": [
         "jra"
@@ -84,8 +79,8 @@
     {
       "date": "2026-12-29",
       "before_count": 11,
-      "after_count": 11,
-      "changed": false,
+      "after_count": 12,
+      "changed": true,
       "failed_sports": [
         "jra"
       ]
@@ -140,17 +135,30 @@
       "before_count": 14,
       "after_count": 14,
       "changed": false,
-      "failed_sports": []
+      "failed_sports": [
+        "jra"
+      ]
     },
     {
       "date": "2027-01-05",
       "before_count": 15,
       "after_count": 15,
       "changed": false,
-      "failed_sports": []
+      "failed_sports": [
+        "jra"
+      ]
     },
     {
       "date": "2027-01-06",
+      "before_count": 12,
+      "after_count": 12,
+      "changed": false,
+      "failed_sports": [
+        "jra"
+      ]
+    },
+    {
+      "date": "2027-01-07",
       "before_count": 11,
       "after_count": 12,
       "changed": true,
@@ -161,13 +169,6 @@
   ],
   "retried_unresolved_count": 60,
   "retried_unresolved": [
-    {
-      "date": "2026-09-24",
-      "sport": "jra",
-      "ok": false,
-      "changed": false,
-      "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0924.html"
-    },
     {
       "date": "2026-09-25",
       "sport": "jra",
@@ -580,10 +581,17 @@
       "ok": false,
       "changed": false,
       "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1221.html"
+    },
+    {
+      "date": "2026-12-22",
+      "sport": "jra",
+      "ok": false,
+      "changed": false,
+      "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html"
     }
   ],
   "unresolved_before_count": 72,
-  "unresolved_after_count": 72,
+  "unresolved_after_count": 76,
   "new_addition_count": 0,
   "new_additions": [],
   "discovery_results": [
@@ -625,7 +633,7 @@
       "ok": false,
       "official_entry_count": 0,
       "added_count": 0,
-      "error": "JRA月間開催日程を確認できませんでした"
+      "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/jan.html"
     }
   ],
   "sources": [
@@ -635,7 +643,7 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 347,
+      "entry_count": 348,
       "fetched_urls": [
         "https://www.keirin.jp/sp/raceschedule?scyy=2026&scym=12",
         "https://www.keirin.jp/sp/raceschedule?scyy=2027&scym=01"
@@ -652,12 +660,6 @@
       "entry_count": 64,
       "fetched_urls": [
         "https://autorace.jp/calendar/first/schedule.pdf",
-        "https://autorace.jp/race_info/Program/kawaguchi/2026-12-22",
-        "https://autorace.jp/race_info/Program/isesaki/2026-12-22",
-        "https://autorace.jp/race_info/Program/hamamatsu/2026-12-22",
-        "https://autorace.jp/race_info/Program/iizuka/2026-12-22",
-        "https://autorace.jp/race_info/Program/sanyo/2026-12-22",
-        "https://autorace.jp/race_info/Program/sanyo/2026-12-22_01",
         "https://autorace.jp/race_info/Program/kawaguchi/2026-12-23",
         "https://autorace.jp/race_info/Program/isesaki/2026-12-23",
         "https://autorace.jp/race_info/Program/hamamatsu/2026-12-23",
@@ -747,7 +749,13 @@
         "https://autorace.jp/race_info/Program/hamamatsu/2027-01-06",
         "https://autorace.jp/race_info/Program/iizuka/2027-01-06",
         "https://autorace.jp/race_info/Program/sanyo/2027-01-06",
-        "https://autorace.jp/race_info/Program/sanyo/2027-01-06_01"
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-06_01",
+        "https://autorace.jp/race_info/Program/kawaguchi/2027-01-07",
+        "https://autorace.jp/race_info/Program/isesaki/2027-01-07",
+        "https://autorace.jp/race_info/Program/hamamatsu/2027-01-07",
+        "https://autorace.jp/race_info/Program/iizuka/2027-01-07",
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-07",
+        "https://autorace.jp/race_info/Program/sanyo/2027-01-07_01"
       ],
       "warnings": [],
       "error": "オートレース日程PDFに対象月が見つかりませんでした"
@@ -758,7 +766,7 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 56,
+      "entry_count": 55,
       "fetched_urls": [
         "https://www.boatrace.jp/owpc/pc/race/monthlyschedule?ym=202612",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=03&hd=20261201",
@@ -810,20 +818,22 @@
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261220",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261221",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=07&hd=20261222",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=01&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=02&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=06&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=08&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=09&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=11&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=15&hd=20261223",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=16&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=18&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=19&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=20&hd=20261223",
         "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=21&hd=20261223",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261223",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=01&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=02&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=06&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=08&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=09&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=10&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=11&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=13&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=15&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=18&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=19&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=20&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=23&hd=20261224",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=24&hd=20261224",
         "https://www.boatrace.jp/owpc/pc/race/monthlyschedule?ym=202701"
       ],
       "warnings": [],
@@ -835,13 +845,9 @@
       "attempts": 17,
       "success_count": 17,
       "failure_count": 0,
-      "entry_count": 110,
+      "entry_count": 107,
       "fetched_urls": [
         "https://www.keiba.go.jp/KeibaWeb/MonthlyConveneInfo/MonthlyConveneInfoTop?k_year=2026&k_month=12",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F22&k_babaCode=18",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F22&k_babaCode=22",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F22&k_babaCode=24",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F22&k_babaCode=27",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=18",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=22",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F23&k_babaCode=24",
@@ -899,7 +905,10 @@
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F05&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F06&k_babaCode=18",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F06&k_babaCode=23",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F06&k_babaCode=32"
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F06&k_babaCode=32",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F07&k_babaCode=18",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F07&k_babaCode=23",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2027%2F01%2F07&k_babaCode=32"
       ],
       "warnings": [],
       "error": ""
@@ -908,11 +917,10 @@
       "sport": "jra",
       "ok": false,
       "attempts": 77,
-      "success_count": 4,
-      "failure_count": 73,
-      "entry_count": 8,
+      "success_count": 0,
+      "failure_count": 77,
+      "entry_count": 0,
       "fetched_urls": [
-        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1223.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1224.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1225.html",
@@ -928,7 +936,7 @@
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0104.html",
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0105.html",
         "https://www.jra.go.jp/keiba/calendar2027/2027/1/0106.html",
-        "https://www.jra.go.jp/keiba/calendar2026/2026/9/0924.html",
+        "https://www.jra.go.jp/keiba/calendar2027/2027/1/0107.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0925.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0928.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/9/0929.html",
@@ -988,10 +996,11 @@
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1217.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1218.html",
         "https://www.jra.go.jp/keiba/calendar2026/2026/12/1221.html",
+        "https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html",
         "https://www.jra.go.jp/keiba/calendar2027/jan.html"
       ],
       "warnings": [],
-      "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1223.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1224.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1225.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1228.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1229.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1230.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1231.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0101.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0102.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0103.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0106.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0924.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0925.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0928.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0929.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0930.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1001.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1002.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1005.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1006.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1007.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1008.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1009.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1013.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1014.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1015.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1016.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1019.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1020.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1021.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1022.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1023.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1026.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1027.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1028.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1029.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1030.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1102.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1103.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1104.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1105.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1106.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1109.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1110.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1111.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1112.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1113.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1116.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1117.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1118.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1119.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1120.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1124.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1125.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1126.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1127.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1201.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1202.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1203.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1204.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1207.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1208.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1209.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1210.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1211.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1214.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1215.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1216.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1217.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1218.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1221.html / JRA月間開催日程を確認できませんでした"
+      "error": "403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1223.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1224.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1225.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1226.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1227.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1228.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1229.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1230.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1231.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0101.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0102.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0103.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0104.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0105.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0106.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/2027/1/0107.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0925.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0928.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0929.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/9/0930.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1001.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1002.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1005.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1006.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1007.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1008.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1009.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1013.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1014.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1015.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1016.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1019.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1020.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1021.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1022.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1023.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1026.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1027.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1028.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1029.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/10/1030.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1102.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1103.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1104.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1105.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1106.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1109.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1110.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1111.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1112.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1113.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1116.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1117.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1118.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1119.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1120.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1124.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1125.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1126.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/11/1127.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1201.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1202.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1203.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1204.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1207.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1208.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1209.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1210.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1211.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1214.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1215.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1216.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1217.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1218.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1221.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2026/2026/12/1222.html / 403 Client Error: Forbidden for url: https://www.jra.go.jp/keiba/calendar2027/jan.html"
     }
   ]
 }

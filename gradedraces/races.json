@@ -5838,7 +5838,7 @@
     "venue": "浦和",
     "grade": "SⅠ",
     "name": "ゴールドカップ",
-    "winner": ""
+    "winner": "リコースパロー"
   },
   {
     "date": "2026-12-23",
@@ -5847,7 +5847,7 @@
     "venue": "名古屋",
     "grade": "JpnⅢ",
     "name": "名古屋大賞典",
-    "winner": ""
+    "winner": "ロンギングフォユー"
   },
   {
     "date": "2026-12-24",
@@ -5878,6 +5878,15 @@
   },
   {
     "date": "2026-12-26",
+    "time": "17:15",
+    "sport": "nar",
+    "venue": "高知",
+    "grade": "",
+    "name": "金の鞍賞",
+    "winner": ""
+  },
+  {
+    "date": "2026-12-26",
     "time": "",
     "sport": "jra",
     "venue": "中山",
@@ -5892,15 +5901,6 @@
     "venue": "阪神",
     "grade": "GII",
     "name": "阪神C",
-    "winner": ""
-  },
-  {
-    "date": "2026-12-26",
-    "time": "",
-    "sport": "nar",
-    "venue": "高知",
-    "grade": "",
-    "name": "金の鞍賞",
     "winner": ""
   },
   {
