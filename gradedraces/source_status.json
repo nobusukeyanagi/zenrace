@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:59:01.290122+09:00",
+  "generated_at": "2026-12-26T06:01:23.844913+09:00",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 20,
@@ -43,13 +43,12 @@
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=22&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F06&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=32&k_nenndo=2026",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F24&k_babaCode=27",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F26&k_babaCode=31",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=31&k_nenndo=2026",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=22",
-        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=11",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=11&k_nenndo=2026",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=22",
+        "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=32",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F29&k_babaCode=20",
         "https://www.keiba.go.jp/KeibaWeb/DataRoom/JyusyoRaceWinhorse?k_babaCode=20&k_nenndo=2026",
         "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F29&k_babaCode=03",
@@ -79,7 +78,8 @@
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=02",
         "https://www.boatrace.jp/owpc/pc/race/gradesch?hcd=03",
         "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=23&hd=20261225&rno=12",
-        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=12&hd=20261231"
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=12&hd=20261231",
+        "https://www.boatrace.jp/owpc/pc/race/raceindex?jcd=16&hd=20270109"
       ],
       "warnings": [],
       "error": ""
@@ -88,9 +88,11 @@
       "name": "競輪",
       "ok": false,
       "patch_count": 0,
-      "fetched_urls": [],
+      "fetched_urls": [
+        "https://keirin.jp:443/pc/sorry/index.html"
+      ],
       "warnings": [],
-      "error": "HTTPSConnectionPool(host='keirin.jp', port=443): Max retries exceeded with url: /pc/graderaceschedule (Caused by ResponseError('too many 500 error responses'))"
+      "error": "競輪グレード日程の内容を確認できません"
     },
     {
       "name": "オートレース",

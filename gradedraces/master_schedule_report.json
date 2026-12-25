@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:56:24.927683+09:00",
-  "base_date": "2026-12-25",
+  "generated_at": "2026-12-26T05:58:53.316182+09:00",
+  "base_date": "2026-12-26",
   "calendar_years": [
     2026,
     2027
@@ -1738,8 +1738,8 @@
       "record_count": 0,
       "fetched_urls": [],
       "warnings": [
-        "2026年度: 未公開または取得失敗 (HTTPSConnectionPool(host='keirin.jp', port=443): Max retries exceeded with url: /pc/graderaceschedule?scyy=2026 (Caused by ResponseError('too many 500 error responses')))",
-        "2027年度: 未公開または取得失敗 (HTTPSConnectionPool(host='keirin.jp', port=443): Max retries exceeded with url: /pc/graderaceschedule?scyy=2027 (Caused by ResponseError('too many 500 error responses')))"
+        "2026年度: 日程を解析できませんでした",
+        "2027年度: 日程を解析できませんでした"
       ],
       "error": "競輪日程を取得できませんでした"
     },

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:59:01.290408+09:00",
-  "center_date": "2026-12-25",
+  "generated_at": "2026-12-26T06:01:23.845305+09:00",
+  "center_date": "2026-12-26",
   "past_unresolved_count": 19,
   "upcoming_missing_time_count": 17,
   "past_unresolved": [
@@ -227,16 +227,6 @@
     {
       "date": "2026-12-29",
       "sport": "nar",
-      "venue": "大井",
-      "grade": "GⅠ",
-      "name": "東京大賞典",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "sport": "nar",
       "venue": "帯広",
       "grade": "BG2",
       "name": "ヤングチャンピオンシップ",
@@ -370,6 +360,16 @@
       "venue": "立川",
       "grade": "GⅢ",
       "name": "",
+      "missing": [
+        "time"
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "sport": "boat",
+      "venue": "児島",
+      "grade": "GⅢ",
+      "name": "オールレディース",
       "missing": [
         "time"
       ]

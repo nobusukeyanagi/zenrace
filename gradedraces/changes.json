@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:59:01.290099+09:00",
-  "center_date": "2026-12-25",
+  "generated_at": "2026-12-26T06:01:23.844894+09:00",
+  "center_date": "2026-12-26",
   "selection_mode": "smart",
   "selection_counts": {
     "unresolved": 20,
@@ -8,7 +8,7 @@
     "upcoming": 26
   },
   "target_count": 46,
-  "change_count": 14,
+  "change_count": 12,
   "changes": [
     {
       "date": "2026-10-10",
@@ -281,84 +281,30 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "sport": "nar",
-      "venue": "園田",
-      "name": "兵庫ゴールドトロフィー",
+      "venue": "大井",
+      "name": "東京大賞典",
       "before": {
-        "date": "2026-12-24",
-        "time": "16:15",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "JpnⅢ",
-        "name": "兵庫ゴールドトロフィー",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-24",
-        "time": "16:15",
-        "sport": "nar",
-        "venue": "園田",
-        "grade": "JpnⅢ",
-        "name": "兵庫ゴールドトロフィー",
-        "winner": "ベルジュロネット"
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F24&k_babaCode=27",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-27",
-      "sport": "nar",
-      "venue": "佐賀",
-      "name": "中島記念",
-      "before": {
-        "date": "2026-12-27",
+        "date": "2026-12-29",
         "time": "",
         "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "中島記念",
+        "venue": "大井",
+        "grade": "GⅠ",
+        "name": "東京大賞典",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-27",
-        "time": "18:15",
+        "date": "2026-12-29",
+        "time": "15:40",
         "sport": "nar",
-        "venue": "佐賀",
-        "grade": "",
-        "name": "中島記念",
+        "venue": "大井",
+        "grade": "GⅠ",
+        "name": "東京大賞典",
         "winner": ""
       },
       "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=32",
-      "note": "地方競馬公式レース情報"
-    },
-    {
-      "date": "2026-12-27",
-      "sport": "nar",
-      "venue": "水沢",
-      "name": "金杯",
-      "before": {
-        "date": "2026-12-27",
-        "time": "",
-        "sport": "nar",
-        "venue": "水沢",
-        "grade": "M2",
-        "name": "金杯",
-        "winner": ""
-      },
-      "after": {
-        "date": "2026-12-27",
-        "time": "17:05",
-        "sport": "nar",
-        "venue": "水沢",
-        "grade": "M2",
-        "name": "金杯",
-        "winner": ""
-      },
-      "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F27&k_babaCode=11",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F29&k_babaCode=20",
       "note": "地方競馬公式レース情報"
     },
     {
@@ -368,7 +314,7 @@
       "name": "",
       "before": {
         "date": "2026-12-25",
-        "time": "",
+        "time": "14:10",
         "sport": "boat",
         "venue": "唐津",
         "grade": "GⅢ",
@@ -382,7 +328,7 @@
         "venue": "唐津",
         "grade": "GⅢ",
         "name": "",
-        "winner": ""
+        "winner": "吉田 凌太朗"
       },
       "source": "ボートレース",
       "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=23&hd=20261225&rno=12",
