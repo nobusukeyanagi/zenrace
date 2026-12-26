@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T06:01:23.965378+09:00",
-  "base_date": "2026-12-26",
+  "generated_at": "2026-12-27T04:50:21.225162+09:00",
+  "base_date": "2026-12-27",
   "steps": [
     {
       "command": [
@@ -48,13 +48,13 @@
     "master_added": 0,
     "master_deferred_additions": 130,
     "master_new_addition_end": "2027-01-31",
-    "master_updated": 10,
+    "master_updated": 11,
     "master_review_required": 0,
     "master_duplicates": 0,
     "detail_targets": 46,
-    "detail_changes": 12,
-    "past_unresolved": 19,
-    "upcoming_missing_time": 17,
+    "detail_changes": 15,
+    "past_unresolved": 21,
+    "upcoming_missing_time": 13,
     "detail_source_failures": 1
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T06:01:23.845305+09:00",
-  "center_date": "2026-12-26",
-  "past_unresolved_count": 19,
-  "upcoming_missing_time_count": 17,
+  "generated_at": "2026-12-27T04:50:21.074491+09:00",
+  "center_date": "2026-12-27",
+  "past_unresolved_count": 21,
+  "upcoming_missing_time_count": 13,
   "past_unresolved": [
     {
       "date": "2026-10-10",
@@ -201,9 +201,7 @@
         "time",
         "winner"
       ]
-    }
-  ],
-  "upcoming_missing_time": [
+    },
     {
       "date": "2026-12-26",
       "sport": "jra",
@@ -223,7 +221,9 @@
       "missing": [
         "time"
       ]
-    },
+    }
+  ],
+  "upcoming_missing_time": [
     {
       "date": "2026-12-29",
       "sport": "nar",
@@ -277,16 +277,6 @@
     {
       "date": "2026-12-31",
       "sport": "nar",
-      "venue": "園田",
-      "grade": "重賞Ⅰ",
-      "name": "園田ジュニアカップ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "sport": "nar",
       "venue": "大井",
       "grade": "SⅠ",
       "name": "東京2歳優駿牝馬",
@@ -310,16 +300,6 @@
       "venue": "笠松",
       "grade": "SPⅠ",
       "name": "東海ゴールドカップ",
-      "missing": [
-        "time"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "sport": "nar",
-      "venue": "高知",
-      "grade": "",
-      "name": "高知県知事賞",
       "missing": [
         "time"
       ]

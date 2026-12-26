@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T06:01:23.844894+09:00",
-  "center_date": "2026-12-26",
+  "generated_at": "2026-12-27T04:50:21.074135+09:00",
+  "center_date": "2026-12-27",
   "selection_mode": "smart",
   "selection_counts": {
-    "unresolved": 20,
-    "recent_verification": 1,
-    "upcoming": 26
+    "unresolved": 22,
+    "recent_verification": 4,
+    "upcoming": 23
   },
   "target_count": 46,
-  "change_count": 12,
+  "change_count": 15,
   "changes": [
     {
       "date": "2026-10-10",
@@ -157,7 +157,7 @@
         "venue": "中山",
         "grade": "GⅠ",
         "name": "ホープフルS",
-        "winner": ""
+        "winner": "スタースポット"
       },
       "after": {
         "date": "2026-12-26",
@@ -166,7 +166,7 @@
         "venue": "中山",
         "grade": "GI",
         "name": "ホープフルS",
-        "winner": ""
+        "winner": "スタースポット"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -184,7 +184,7 @@
         "venue": "阪神",
         "grade": "GⅡ",
         "name": "阪神C",
-        "winner": ""
+        "winner": "ダイヤモンドノット"
       },
       "after": {
         "date": "2026-12-26",
@@ -193,7 +193,7 @@
         "venue": "阪神",
         "grade": "GII",
         "name": "阪神C",
-        "winner": ""
+        "winner": "ダイヤモンドノット"
       },
       "source": "JRA",
       "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2026/jyusyo.html",
@@ -281,58 +281,139 @@
       "note": "JRA重賞一覧"
     },
     {
-      "date": "2026-12-29",
-      "sport": "nar",
-      "venue": "大井",
-      "name": "東京大賞典",
+      "date": "2027-01-10",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "フェアリーS",
       "before": {
-        "date": "2026-12-29",
+        "date": "2027-01-10",
         "time": "",
-        "sport": "nar",
-        "venue": "大井",
-        "grade": "GⅠ",
-        "name": "東京大賞典",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GⅢ",
+        "name": "フェアリーS",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-29",
-        "time": "15:40",
-        "sport": "nar",
-        "venue": "大井",
-        "grade": "GⅠ",
-        "name": "東京大賞典",
+        "date": "2027-01-10",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "フェアリーS",
         "winner": ""
       },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/datafile/seiseki/replay/2027/jyusyo.html",
+      "note": "JRA重賞一覧"
+    },
+    {
+      "date": "2027-01-10",
+      "sport": "jra",
+      "venue": "中山",
+      "name": "フェアリーS",
+      "before": {
+        "date": "2027-01-10",
+        "time": "",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "フェアリーS",
+        "winner": ""
+      },
+      "after": {
+        "date": "2027-01-10",
+        "time": "09:50",
+        "sport": "jra",
+        "venue": "中山",
+        "grade": "GIII",
+        "name": "フェアリーS",
+        "winner": ""
+      },
+      "source": "JRA",
+      "evidence_url": "https://www.jra.go.jp/keiba/calendar2027/2027/1/0110.html",
+      "note": "JRA競馬番組"
+    },
+    {
+      "date": "2026-12-26",
+      "sport": "nar",
+      "venue": "高知",
+      "name": "金の鞍賞",
+      "before": {
+        "date": "2026-12-26",
+        "time": "17:15",
+        "sport": "nar",
+        "venue": "高知",
+        "grade": "",
+        "name": "金の鞍賞",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-26",
+        "time": "17:15",
+        "sport": "nar",
+        "venue": "高知",
+        "grade": "",
+        "name": "金の鞍賞",
+        "winner": "ベアマグナム"
+      },
       "source": "地方競馬",
-      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F29&k_babaCode=20",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F26&k_babaCode=31",
       "note": "地方競馬公式レース情報"
     },
     {
-      "date": "2026-12-25",
-      "sport": "boat",
-      "venue": "唐津",
-      "name": "",
+      "date": "2026-12-31",
+      "sport": "nar",
+      "venue": "園田",
+      "name": "園田ジュニアカップ",
       "before": {
-        "date": "2026-12-25",
-        "time": "14:10",
-        "sport": "boat",
-        "venue": "唐津",
-        "grade": "GⅢ",
-        "name": "",
+        "date": "2026-12-31",
+        "time": "",
+        "sport": "nar",
+        "venue": "園田",
+        "grade": "重賞Ⅰ",
+        "name": "園田ジュニアカップ",
         "winner": ""
       },
       "after": {
-        "date": "2026-12-25",
-        "time": "14:10",
-        "sport": "boat",
-        "venue": "唐津",
-        "grade": "GⅢ",
-        "name": "",
-        "winner": "吉田 凌太朗"
+        "date": "2026-12-31",
+        "time": "16:05",
+        "sport": "nar",
+        "venue": "園田",
+        "grade": "重賞Ⅰ",
+        "name": "園田ジュニアカップ",
+        "winner": ""
       },
-      "source": "ボートレース",
-      "evidence_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?jcd=23&hd=20261225&rno=12",
-      "note": "BOAT RACE公式12R結果"
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F31&k_babaCode=27",
+      "note": "地方競馬公式レース情報"
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "nar",
+      "venue": "高知",
+      "name": "高知県知事賞",
+      "before": {
+        "date": "2026-12-31",
+        "time": "",
+        "sport": "nar",
+        "venue": "高知",
+        "grade": "",
+        "name": "高知県知事賞",
+        "winner": ""
+      },
+      "after": {
+        "date": "2026-12-31",
+        "time": "17:30",
+        "sport": "nar",
+        "venue": "高知",
+        "grade": "",
+        "name": "高知県知事賞",
+        "winner": ""
+      },
+      "source": "地方競馬",
+      "evidence_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceList?k_raceDate=2026%2F12%2F31&k_babaCode=31",
+      "note": "地方競馬公式レース情報"
     }
   ]
 }
